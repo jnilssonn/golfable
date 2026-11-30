@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**300 commits** since 2026-02-02 · **3** in the last 30 days · last updated 2026-11-30
+**303 commits** since 2026-02-02 · **6** in the last 30 days · last updated 2026-11-30
 
 **Contributors**
 
-- jnilssonn — 235 commits
-- Claude (AI pair programmer) — 83 commits
+- jnilssonn — 238 commits
+- Claude (AI pair programmer) — 85 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-11-30 | Test UI on iPhone, Android Chrome and Firefox profiles and show before/after images |
+| 2026-11-30 | Add a mobile UI checker and designer subagent |
 | 2026-11-30 | Warn Claude sessions that commit subjects are published to the showcase repo |
 | 2026-11-30 | Give Claude sessions a project guide and a README that matches the app |
 | 2026-09-18 | Sync commit activity to the public showcase repo |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-09-13 | Search clubs from inside the popup instead of the field itself |
 | 2026-09-12 | Show fewer clubs at once and keep the phone keyboard down |
 | 2026-09-07 | Add a group-codes section to the Manage page |
-| 2026-09-07 | Drop the all-groups round board; every join link is per-group |
-| 2026-09-07 | Land invite links in the player's own group, seat already theirs |
 <!-- activity:end -->
 
 <br>
