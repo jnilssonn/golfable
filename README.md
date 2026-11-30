@@ -173,12 +173,22 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**297 commits** since 2026-02-02 · **165** in the last 30 days · last updated 2026-09-18
+**300 commits** since 2026-02-02 · **3** in the last 30 days · last updated 2026-11-30
+
+**Contributors**
+
+- jnilssonn — 235 commits
+- Claude (AI pair programmer) — 83 commits
+- Morgan Johansson — 4 commits
+- Sebastian Fröberg — 3 commits
+- Mojjozz — 2 commits
 
 **Recent changes**
 
 | Date | Change |
 |---|---|
+| 2026-11-30 | Warn Claude sessions that commit subjects are published to the showcase repo |
+| 2026-11-30 | Give Claude sessions a project guide and a README that matches the app |
 | 2026-09-18 | Sync commit activity to the public showcase repo |
 | 2026-09-13 | Give the phone a club picker screen instead of a dropdown |
 | 2026-09-13 | Open the club list at the top of the screen on a phone |
@@ -187,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-09-07 | Add a group-codes section to the Manage page |
 | 2026-09-07 | Drop the all-groups round board; every join link is per-group |
 | 2026-09-07 | Land invite links in the player's own group, seat already theirs |
-| 2026-09-07 | Stack par over stroke index in the scorecard header badge |
-| 2026-09-07 | Let the players breathe under the scorecard header |
 <!-- activity:end -->
 
 <br>
