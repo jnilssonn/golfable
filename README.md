@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**311 commits** since 2026-02-02 · **14** in the last 30 days · last updated 2026-12-01
+**313 commits** since 2026-02-02 · **16** in the last 30 days · last updated 2026-12-01
 
 **Contributors**
 
-- jnilssonn — 246 commits
-- Claude (AI pair programmer) — 91 commits
+- jnilssonn — 248 commits
+- Claude (AI pair programmer) — 92 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-01 | Save each chip and penalty once instead of twice |
 | 2026-12-01 | Play Stableford rounds with handicap points, net scores and standings |
 | 2026-12-01 | Show advanced tracking only in the round popups, not on the lobby cards |
 | 2026-12-01 | Fit four players on one phone screen by setting advanced tracking in the join and round settings sheets |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-11-30 | Test UI on iPhone, Android Chrome and Firefox profiles and show before/after images |
 | 2026-11-30 | Add a mobile UI checker and designer subagent |
 | 2026-11-30 | Warn Claude sessions that commit subjects are published to the showcase repo |
-| 2026-11-30 | Give Claude sessions a project guide and a README that matches the app |
 <!-- activity:end -->
 
 <br>
