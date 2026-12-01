@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**303 commits** since 2026-02-02 · **6** in the last 30 days · last updated 2026-11-30
+**309 commits** since 2026-02-02 · **12** in the last 30 days · last updated 2026-12-01
 
 **Contributors**
 
-- jnilssonn — 238 commits
-- Claude (AI pair programmer) — 85 commits
+- jnilssonn — 244 commits
+- Claude (AI pair programmer) — 90 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,16 +187,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-01 | Show advanced tracking only in the round popups, not on the lobby cards |
+| 2026-12-01 | Fit four players on one phone screen by setting advanced tracking in the join and round settings sheets |
+| 2026-12-01 | Note how to check iPhone screenshots properly |
+| 2026-12-01 | Drop the plus handicap option and give the bottom buttons more room above the home indicator |
+| 2026-12-01 | Ask players and guests for a start handicap, and show it in the lobby and on the profile |
 | 2026-11-30 | Test UI on iPhone, Android Chrome and Firefox profiles and show before/after images |
 | 2026-11-30 | Add a mobile UI checker and designer subagent |
 | 2026-11-30 | Warn Claude sessions that commit subjects are published to the showcase repo |
 | 2026-11-30 | Give Claude sessions a project guide and a README that matches the app |
 | 2026-09-18 | Sync commit activity to the public showcase repo |
-| 2026-09-13 | Give the phone a club picker screen instead of a dropdown |
-| 2026-09-13 | Open the club list at the top of the screen on a phone |
-| 2026-09-13 | Search clubs from inside the popup instead of the field itself |
-| 2026-09-12 | Show fewer clubs at once and keep the phone keyboard down |
-| 2026-09-07 | Add a group-codes section to the Manage page |
 <!-- activity:end -->
 
 <br>
