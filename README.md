@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**313 commits** since 2026-02-02 · **16** in the last 30 days · last updated 2026-12-01
+**321 commits** since 2026-02-02 · **24** in the last 30 days · last updated 2026-12-01
 
 **Contributors**
 
-- jnilssonn — 248 commits
-- Claude (AI pair programmer) — 92 commits
+- jnilssonn — 256 commits
+- Claude (AI pair programmer) — 97 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,16 +187,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-01 | Make the text inside the approach circle a little smaller |
 | 2026-12-01 | Save each chip and penalty once instead of twice |
+| 2026-12-01 | Colour the approach misses green, orange or red and make the text in the circle smaller |
+| 2026-12-01 | Make the approach target a little smaller and the putting rings bigger and easier to read |
 | 2026-12-01 | Play Stableford rounds with handicap points, net scores and standings |
+| 2026-12-01 | Put the approach target above the club tiles and keep it in view while picking a club |
 | 2026-12-01 | Show advanced tracking only in the round popups, not on the lobby cards |
 | 2026-12-01 | Fit four players on one phone screen by setting advanced tracking in the join and round settings sheets |
+| 2026-12-01 | Show on the profile where strokes are lost, with clearer driving, approach, putting and penalty stats |
 | 2026-12-01 | Note how to check iPhone screenshots properly |
-| 2026-12-01 | Drop the plus handicap option and give the bottom buttons more room above the home indicator |
-| 2026-12-01 | Ask players and guests for a start handicap, and show it in the lobby and on the profile |
-| 2026-11-30 | Test UI on iPhone, Android Chrome and Firefox profiles and show before/after images |
-| 2026-11-30 | Add a mobile UI checker and designer subagent |
-| 2026-11-30 | Warn Claude sessions that commit subjects are published to the showcase repo |
 <!-- activity:end -->
 
 <br>
