@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**391 commits** since 2026-02-02 · **94** in the last 30 days · last updated 2026-12-02
+**395 commits** since 2026-02-02 · **98** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 313 commits
-- Claude (AI pair programmer) — 133 commits
+- jnilssonn — 317 commits
+- Claude (AI pair programmer) — 135 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,16 +187,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Show the putting level after 9 holes with putts instead of 18 |
 | 2026-12-02 | Make the app build fail on type errors and fix the ones it had |
 | 2026-12-02 | Give ladder putting short, medium, long and lag lanes with a per-distance summary, and replace Make 10 in a row with a clock drill at 3 or 6 ft |
 | 2026-12-02 | Show both players' full names on a scramble team row |
+| 2026-12-02 | Show putts per hole and round, and a skill level with the next step on each insight, in calm green |
 | 2026-12-02 | Keep team cards at the top and simplify a wide scorecard table |
 | 2026-12-02 | Make advanced tracking quicker to move through, easier to reach, and clear that up means fairway hit |
 | 2026-12-02 | Show every running round on the home screen and let players quit a round at any time |
 | 2026-12-02 | Make the handicap button next to each lobby player smaller |
 | 2026-12-02 | Show a Best Ball team as one card on the scorecard and rank the teams on the leaderboard |
-| 2026-12-02 | Fit the approach card on one phone screen and size the driving lanes by how often each side is missed |
-| 2026-12-02 | Swipe the game history table left or right to change page |
 <!-- activity:end -->
 
 <br>
