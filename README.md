@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**329 commits** since 2026-02-02 · **32** in the last 30 days · last updated 2026-12-02
+**331 commits** since 2026-02-02 · **34** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 264 commits
-- Claude (AI pair programmer) — 101 commits
+- jnilssonn — 266 commits
+- Claude (AI pair programmer) — 102 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Suggest the clubs you use most on par 3s for the quick club buttons |
 | 2026-12-02 | Pick up a hole with a beer, a cocktail or any emoji and count them at the end of the round |
 | 2026-12-02 | Let players remove a round from their own history with a confirm step |
 | 2026-12-02 | Keep scores that fail to save, move on to the next hole, and let the player send them later |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-01 | Colour the approach misses green, orange or red and make the text in the circle smaller |
 | 2026-12-01 | Make the approach target a little smaller and the putting rings bigger and easier to read |
 | 2026-12-01 | Play Stableford rounds with handicap points, net scores and standings |
-| 2026-12-01 | Put the approach target above the club tiles and keep it in view while picking a club |
 <!-- activity:end -->
 
 <br>
