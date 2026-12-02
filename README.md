@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**371 commits** since 2026-02-02 · **74** in the last 30 days · last updated 2026-12-02
+**374 commits** since 2026-02-02 · **77** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 305 commits
-- Claude (AI pair programmer) — 120 commits
+- jnilssonn — 306 commits
+- Claude (AI pair programmer) — 122 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Fit the approach card on one phone screen and size the driving lanes by how often each side is missed |
 | 2026-12-02 | Swipe the game history table left or right to change page |
 | 2026-12-02 | Tell players when the next hole can't be reached and say honestly what a lost connection means for their scores |
 | 2026-12-02 | Let players jump straight to any hole from a Go to hole sheet |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Note how to debug blank profile screenshots from a fake API |
 | 2026-12-02 | Add practice mode with putting, chipping and range drills |
 | 2026-12-02 | Bring back the 2 / 3 / 4 buttons for players per team on quickplay |
-| 2026-12-02 | Pick the game format and team size on quickplay from a dropdown instead of a long list of cards |
 <!-- activity:end -->
 
 <br>
