@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**335 commits** since 2026-02-02 · **38** in the last 30 days · last updated 2026-12-02
+**337 commits** since 2026-02-02 · **40** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 270 commits
-- Claude (AI pair programmer) — 104 commits
+- jnilssonn — 272 commits
+- Claude (AI pair programmer) — 105 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Open lists, menus, help texts and calendars as bottom sheets on a phone, and pick club and course on one screen |
 | 2026-12-02 | Let a group skip holes and play them in any order without the round getting stuck |
 | 2026-12-02 | Guide new players through a skippable profile setup the first time they open their page |
 | 2026-12-02 | Suggest the clubs you use most on par 3s for the quick club buttons |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-01 | Fill in hole tracking with swipes: usual club already chosen, one stroke for two putts, and clearer saving |
 | 2026-12-01 | Make the text inside the approach circle a little smaller |
 | 2026-12-01 | Save each chip and penalty once instead of twice |
-| 2026-12-01 | Colour the approach misses green, orange or red and make the text in the circle smaller |
 <!-- activity:end -->
 
 <br>
