@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**367 commits** since 2026-02-02 · **70** in the last 30 days · last updated 2026-12-02
+**369 commits** since 2026-02-02 · **72** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 302 commits
-- Claude (AI pair programmer) — 118 commits
+- jnilssonn — 304 commits
+- Claude (AI pair programmer) — 119 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Tell players when the next hole can't be reached and say honestly what a lost connection means for their scores |
 | 2026-12-02 | Let players jump straight to any hole from a Go to hole sheet |
 | 2026-12-02 | Use the approach-shot circle for the range target ladder |
 | 2026-12-02 | Keep the not-sent note from covering the bottom player row |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Bring back the 2 / 3 / 4 buttons for players per team on quickplay |
 | 2026-12-02 | Pick the game format and team size on quickplay from a dropdown instead of a long list of cards |
 | 2026-12-02 | Show Greensome and Foursome as pair formats using the team screens |
-| 2026-12-02 | Play Scramble and Best Ball with teams in the lobby, scorecard and leaderboard |
 <!-- activity:end -->
 
 <br>
