@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**362 commits** since 2026-02-02 · **65** in the last 30 days · last updated 2026-12-02
+**365 commits** since 2026-02-02 · **68** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 297 commits
-- Claude (AI pair programmer) — 116 commits
+- jnilssonn — 300 commits
+- Claude (AI pair programmer) — 117 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -189,6 +189,7 @@ automatically from the development repository on every release.
 |---|---|
 | 2026-12-02 | Use the approach-shot circle for the range target ladder |
 | 2026-12-02 | Keep the not-sent note from covering the bottom player row |
+| 2026-12-02 | Stop the decorative shapes showing through cards and form fields |
 | 2026-12-02 | Note how to debug blank profile screenshots from a fake API |
 | 2026-12-02 | Add practice mode with putting, chipping and range drills |
 | 2026-12-02 | Bring back the 2 / 3 / 4 buttons for players per team on quickplay |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Show Greensome and Foursome as pair formats using the team screens |
 | 2026-12-02 | Play Scramble and Best Ball with teams in the lobby, scorecard and leaderboard |
 | 2026-12-02 | Show the Google name and photo after first sign-in and explain failed sign-ins |
-| 2026-12-02 | Let players skip past untracked holes in the catch-up flow without going round in circles |
 <!-- activity:end -->
 
 <br>
