@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**382 commits** since 2026-02-02 · **85** in the last 30 days · last updated 2026-12-02
+**387 commits** since 2026-02-02 · **90** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 309 commits
-- Claude (AI pair programmer) — 127 commits
+- jnilssonn — 310 commits
+- Claude (AI pair programmer) — 131 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,16 +187,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Show both players' full names on a scramble team row |
+| 2026-12-02 | Keep team cards at the top and simplify a wide scorecard table |
 | 2026-12-02 | Make advanced tracking quicker to move through, easier to reach, and clear that up means fairway hit |
 | 2026-12-02 | Show every running round on the home screen and let players quit a round at any time |
 | 2026-12-02 | Make the handicap button next to each lobby player smaller |
+| 2026-12-02 | Show a Best Ball team as one card on the scorecard and rank the teams on the leaderboard |
 | 2026-12-02 | Fit the approach card on one phone screen and size the driving lanes by how often each side is missed |
 | 2026-12-02 | Swipe the game history table left or right to change page |
 | 2026-12-02 | Tell players when the next hole can't be reached and say honestly what a lost connection means for their scores |
 | 2026-12-02 | Let players jump straight to any hole from a Go to hole sheet |
-| 2026-12-02 | Use the approach-shot circle for the range target ladder |
-| 2026-12-02 | Keep the not-sent note from covering the bottom player row |
-| 2026-12-02 | Stop the decorative shapes showing through cards and form fields |
 <!-- activity:end -->
 
 <br>
