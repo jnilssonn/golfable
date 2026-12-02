@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**323 commits** since 2026-02-02 · **26** in the last 30 days · last updated 2026-12-01
+**325 commits** since 2026-02-02 · **28** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 258 commits
-- Claude (AI pair programmer) — 98 commits
+- jnilssonn — 260 commits
+- Claude (AI pair programmer) — 99 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Keep scores that fail to save, move on to the next hole, and let the player send them later |
 | 2026-12-01 | Fill in hole tracking with swipes: usual club already chosen, one stroke for two putts, and clearer saving |
 | 2026-12-01 | Make the text inside the approach circle a little smaller |
 | 2026-12-01 | Save each chip and penalty once instead of twice |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-01 | Put the approach target above the club tiles and keep it in view while picking a club |
 | 2026-12-01 | Show advanced tracking only in the round popups, not on the lobby cards |
 | 2026-12-01 | Fit four players on one phone screen by setting advanced tracking in the join and round settings sheets |
-| 2026-12-01 | Show on the profile where strokes are lost, with clearer driving, approach, putting and penalty stats |
 <!-- activity:end -->
 
 <br>
