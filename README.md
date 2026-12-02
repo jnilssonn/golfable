@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**403 commits** since 2026-02-02 · **106** in the last 30 days · last updated 2026-12-02
+**405 commits** since 2026-02-02 · **108** in the last 30 days · last updated 2026-12-02
 
 **Contributors**
 
-- jnilssonn — 325 commits
-- Claude (AI pair programmer) — 139 commits
+- jnilssonn — 327 commits
+- Claude (AI pair programmer) — 140 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-02 | Hide GPS distances when you're more than 1 km from the green |
 | 2026-12-02 | Show GPS distances to the front, middle and back of the green on the scorecard |
 | 2026-12-02 | Show the install hint on Home only, label the game-code boxes, and skip the par 5 check without par 5s |
 | 2026-12-02 | Give the app one consistent, quicker motion system for pages, holes, sheets and dialogs |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Give ladder putting short, medium, long and lag lanes with a per-distance summary, and replace Make 10 in a row with a clock drill at 3 or 6 ft |
 | 2026-12-02 | Show both players' full names on a scramble team row |
 | 2026-12-02 | Show putts per hole and round, and a skill level with the next step on each insight, in calm green |
-| 2026-12-02 | Keep team cards at the top and simplify a wide scorecard table |
 <!-- activity:end -->
 
 <br>
