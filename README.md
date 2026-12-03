@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**437 commits** since 2026-02-02 · **140** in the last 30 days · last updated 2026-12-03
+**439 commits** since 2026-02-02 · **142** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 358 commits
-- Claude (AI pair programmer) — 154 commits
+- jnilssonn — 359 commits
+- Claude (AI pair programmer) — 155 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Split the profile into Overview, Stats and Rounds tabs with one card style throughout |
 | 2026-12-03 | Fit the event tabs on one row and show which one is open |
 | 2026-12-03 | Make the main screens clearer: labelled menu and home, quieter lobby and save dialogs, tidier summary and stats |
 | 2026-12-03 | Turn the home page into four screens you swipe up through: friends on the course, your game and what's coming up |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-03 | Keep the old season leaderboard until the API that knows seasons is live |
 | 2026-12-03 | Let a regular group run a season: standings across all rounds, best-N rounds, season history and member-started rounds |
 | 2026-12-03 | Fix plurals in the GPS import summary |
-| 2026-12-03 | Tell admins how to fix courses the GPS import can't create, with a button to open the club |
 <!-- activity:end -->
 
 <br>
