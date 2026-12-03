@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**420 commits** since 2026-02-02 · **123** in the last 30 days · last updated 2026-12-03
+**423 commits** since 2026-02-02 · **126** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 342 commits
-- Claude (AI pair programmer) — 148 commits
+- jnilssonn — 345 commits
+- Claude (AI pair programmer) — 150 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Keep the old season leaderboard until the API that knows seasons is live |
+| 2026-12-03 | Let a regular group run a season: standings across all rounds, best-N rounds, season history and member-started rounds |
 | 2026-12-03 | Fix plurals in the GPS import summary |
 | 2026-12-03 | Tell admins how to fix courses the GPS import can't create, with a button to open the club |
 | 2026-12-03 | Draw a simplified green, fairway and tee for holes the map has only as a line |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-03 | Move GPS distances into the pick-up row and add course map previews |
 | 2026-12-03 | Note where the stats benchmark levels live |
 | 2026-12-02 | Let admins import GPS maps for every course at once |
-| 2026-12-02 | Hide GPS distances when you're more than 1 km from the green |
-| 2026-12-02 | Show GPS distances to the front, middle and back of the green on the scorecard |
 <!-- activity:end -->
 
 <br>
