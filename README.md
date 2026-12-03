@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**411 commits** since 2026-02-02 · **114** in the last 30 days · last updated 2026-12-03
+**413 commits** since 2026-02-02 · **116** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 333 commits
-- Claude (AI pair programmer) — 143 commits
+- jnilssonn — 335 commits
+- Claude (AI pair programmer) — 144 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Stop the profile from failing right after sign-in, and bring players back to the page they were on |
 | 2026-12-03 | Move GPS distances into the pick-up row and add course map previews |
 | 2026-12-03 | Note where the stats benchmark levels live |
 | 2026-12-02 | Let admins import GPS maps for every course at once |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Give the app one consistent, quicker motion system for pages, holes, sheets and dialogs |
 | 2026-12-02 | Add Playwright phone tests of the main flows and a build check on every PR |
 | 2026-12-02 | Show the putting level after 9 holes with putts instead of 18 |
-| 2026-12-02 | Make the app build fail on type errors and fix the ones it had |
 <!-- activity:end -->
 
 <br>
