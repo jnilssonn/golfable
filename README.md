@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**431 commits** since 2026-02-02 · **134** in the last 30 days · last updated 2026-12-03
+**434 commits** since 2026-02-02 · **137** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 352 commits
-- Claude (AI pair programmer) — 153 commits
+- jnilssonn — 355 commits
+- Claude (AI pair programmer) — 154 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Turn the home page into four screens you swipe up through: friends on the course, your game and what's coming up |
 | 2026-12-03 | Show what to copy into Min Golf after a round, and keep your official handicap next to the Golfable one |
 | 2026-12-03 | Explain that putts per round counts every round, scaled to 18 holes |
 | 2026-12-03 | Let anyone follow a round live, see the groups on the course map and share a picture of the result |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-03 | Tell admins how to fix courses the GPS import can't create, with a button to open the club |
 | 2026-12-03 | Draw a simplified green, fairway and tee for holes the map has only as a line |
 | 2026-12-03 | Suggest the approach club from your bag distances and how each club's approaches go |
-| 2026-12-03 | Stop the profile from failing right after sign-in, and bring players back to the page they were on |
 <!-- activity:end -->
 
 <br>
