@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**423 commits** since 2026-02-02 · **126** in the last 30 days · last updated 2026-12-03
+**425 commits** since 2026-02-02 · **128** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 345 commits
-- Claude (AI pair programmer) — 150 commits
+- jnilssonn — 346 commits
+- Claude (AI pair programmer) — 151 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Explain that putts per round counts every round, scaled to 18 holes |
 | 2026-12-03 | Keep the old season leaderboard until the API that knows seasons is live |
 | 2026-12-03 | Let a regular group run a season: standings across all rounds, best-N rounds, season history and member-started rounds |
 | 2026-12-03 | Fix plurals in the GPS import summary |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-03 | Stop the profile from failing right after sign-in, and bring players back to the page they were on |
 | 2026-12-03 | Move GPS distances into the pick-up row and add course map previews |
 | 2026-12-03 | Note where the stats benchmark levels live |
-| 2026-12-02 | Let admins import GPS maps for every course at once |
 <!-- activity:end -->
 
 <br>
