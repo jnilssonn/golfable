@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**417 commits** since 2026-02-02 · **120** in the last 30 days · last updated 2026-12-03
+**420 commits** since 2026-02-02 · **123** in the last 30 days · last updated 2026-12-03
 
 **Contributors**
 
-- jnilssonn — 339 commits
-- Claude (AI pair programmer) — 146 commits
+- jnilssonn — 342 commits
+- Claude (AI pair programmer) — 148 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Fix plurals in the GPS import summary |
+| 2026-12-03 | Tell admins how to fix courses the GPS import can't create, with a button to open the club |
 | 2026-12-03 | Draw a simplified green, fairway and tee for holes the map has only as a line |
 | 2026-12-03 | Suggest the approach club from your bag distances and how each club's approaches go |
 | 2026-12-03 | Stop the profile from failing right after sign-in, and bring players back to the page they were on |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-02 | Let admins import GPS maps for every course at once |
 | 2026-12-02 | Hide GPS distances when you're more than 1 km from the green |
 | 2026-12-02 | Show GPS distances to the front, middle and back of the green on the scorecard |
-| 2026-12-02 | Show the install hint on Home only, label the game-code boxes, and skip the par 5 check without par 5s |
-| 2026-12-02 | Give the app one consistent, quicker motion system for pages, holes, sheets and dialogs |
 <!-- activity:end -->
 
 <br>
