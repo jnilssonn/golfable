@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**481 commits** since 2026-02-02 · **184** in the last 30 days · last updated 2026-12-04
+**485 commits** since 2026-02-02 · **188** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 398 commits
-- Claude (AI pair programmer) — 178 commits
+- jnilssonn — 402 commits
+- Claude (AI pair programmer) — 181 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Offer playing a match in the app only on events played on a course, not in a simulator |
+| 2026-12-04 | Word the points hint for outdoor rounds too |
+| 2026-12-04 | Add groups then a knockout, brackets on events played as rounds, playing a match in the app, and league seasons |
 | 2026-12-04 | Show one next match per event on Home, a clearer TV header and a tidier results rail |
 | 2026-12-04 | Show knockouts and leagues on the TV board, follow page, Home and profile, and tell players about new results and opponents |
 | 2026-12-04 | Call the three-player points game Barracuda everywhere |
@@ -194,9 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Run a tournament as a knockout or a league, with a bracket, a table and results players report themselves |
 | 2026-12-04 | Show a newly chosen profile picture straight away in the header and on your page |
 | 2026-12-04 | Redo the AI coach card: one focus, where your strokes go, and a drill for every tip |
-| 2026-12-04 | Show each practice drill as a moving picture with one line of rules, and fold its history into one line |
-| 2026-12-04 | Show where to aim from 3 o'clock once after Start in the clock drill, then only the rolling clock |
-| 2026-12-04 | Speed up the putts to about 1.5 s |
 <!-- activity:end -->
 
 <br>
