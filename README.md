@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**458 commits** since 2026-02-02 · **161** in the last 30 days · last updated 2026-12-04
+**460 commits** since 2026-02-02 · **163** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 375 commits
-- Claude (AI pair programmer) — 167 commits
+- jnilssonn — 377 commits
+- Claude (AI pair programmer) — 168 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Give the app a dark mode that follows the phone, with an Auto, Light and Dark switch in the account menu |
 | 2026-12-04 | Split the profile score mix by par 3s, 4s and 5s and show where the strokes go |
 | 2026-12-04 | Give the profile score chart real round dots, a smooth trend and quick range chips |
 | 2026-12-04 | Add a 3% slope to the clock drill and drop the confusing side label from the aim picture |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Turn the clock drill into a slope drill with aim tips and a phone slope meter, and fold away practice history |
 | 2026-12-04 | Keep the tournament tabs out of the back history and separate the Manage sections |
 | 2026-12-04 | Give the live round the whole screen and tidy the top bar, home and profile |
-| 2026-12-03 | Give every tournament page the new card look, a Manage list with the next step on top, and a three-step way to create a tournament |
 <!-- activity:end -->
 
 <br>
