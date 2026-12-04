@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**463 commits** since 2026-02-02 · **166** in the last 30 days · last updated 2026-12-04
+**465 commits** since 2026-02-02 · **168** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 380 commits
-- Claude (AI pair programmer) — 170 commits
+- jnilssonn — 382 commits
+- Claude (AI pair programmer) — 171 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Show where to aim from 3 o'clock once after Start in the clock drill, then only the rolling clock |
 | 2026-12-04 | Speed up the putts to about 1.5 s |
 | 2026-12-04 | Show a ball rolling round the clock drill on the chosen slope instead of long instructions |
 | 2026-12-04 | Give the app a dark mode that follows the phone, with an Auto, Light and Dark switch in the account menu |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Count the clock drill's aim in cup widths with half-cup marks |
 | 2026-12-04 | Show the clock drill's aim picture at 3 and 9 o'clock for the chosen length and slope |
 | 2026-12-04 | Measure the clock drill slope in percent and redraw the aim pictures with a dotted aim line |
-| 2026-12-04 | Turn the clock drill into a slope drill with aim tips and a phone slope meter, and fold away practice history |
 <!-- activity:end -->
 
 <br>
