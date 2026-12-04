@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**469 commits** since 2026-02-02 · **172** in the last 30 days · last updated 2026-12-04
+**472 commits** since 2026-02-02 · **175** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 386 commits
-- Claude (AI pair programmer) — 172 commits
+- jnilssonn — 389 commits
+- Claude (AI pair programmer) — 173 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Show a newly chosen profile picture straight away in the header and on your page |
 | 2026-12-04 | Redo the AI coach card: one focus, where your strokes go, and a drill for every tip |
 | 2026-12-04 | Show each practice drill as a moving picture with one line of rules, and fold its history into one line |
 | 2026-12-04 | Show where to aim from 3 o'clock once after Start in the clock drill, then only the rolling clock |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Split the profile score mix by par 3s, 4s and 5s and show where the strokes go |
 | 2026-12-04 | Give the profile score chart real round dots, a smooth trend and quick range chips |
 | 2026-12-04 | Add a 3% slope to the clock drill and drop the confusing side label from the aim picture |
-| 2026-12-04 | Count the clock drill's aim in cup widths with half-cup marks |
 <!-- activity:end -->
 
 <br>
