@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**485 commits** since 2026-02-02 · **188** in the last 30 days · last updated 2026-12-04
+**487 commits** since 2026-02-02 · **190** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 402 commits
-- Claude (AI pair programmer) — 181 commits
+- jnilssonn — 404 commits
+- Claude (AI pair programmer) — 182 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Ask for a course before starting a game once a club is picked |
 | 2026-12-04 | Offer playing a match in the app only on events played on a course, not in a simulator |
 | 2026-12-04 | Word the points hint for outdoor rounds too |
 | 2026-12-04 | Add groups then a knockout, brackets on events played as rounds, playing a match in the app, and league seasons |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Pick the game format from grouped cards with icons and short explanations |
 | 2026-12-04 | Run a tournament as a knockout or a league, with a bracket, a table and results players report themselves |
 | 2026-12-04 | Show a newly chosen profile picture straight away in the header and on your page |
-| 2026-12-04 | Redo the AI coach card: one focus, where your strokes go, and a drill for every tip |
 <!-- activity:end -->
 
 <br>
