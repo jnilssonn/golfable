@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**476 commits** since 2026-02-02 · **179** in the last 30 days · last updated 2026-12-04
+**478 commits** since 2026-02-02 · **181** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 393 commits
-- Claude (AI pair programmer) — 175 commits
+- jnilssonn — 395 commits
+- Claude (AI pair programmer) — 176 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Call the three-player points game Barracuda everywhere |
 | 2026-12-04 | Pick the game format from grouped cards with icons and short explanations |
 | 2026-12-04 | Run a tournament as a knockout or a league, with a bracket, a table and results players report themselves |
 | 2026-12-04 | Show a newly chosen profile picture straight away in the header and on your page |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Speed up the putts to about 1.5 s |
 | 2026-12-04 | Show a ball rolling round the clock drill on the chosen slope instead of long instructions |
 | 2026-12-04 | Give the app a dark mode that follows the phone, with an Auto, Light and Dark switch in the account menu |
-| 2026-12-04 | Split the profile score mix by par 3s, 4s and 5s and show where the strokes go |
 <!-- activity:end -->
 
 <br>
