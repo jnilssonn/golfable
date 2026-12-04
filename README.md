@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**460 commits** since 2026-02-02 · **163** in the last 30 days · last updated 2026-12-04
+**463 commits** since 2026-02-02 · **166** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 377 commits
-- Claude (AI pair programmer) — 168 commits
+- jnilssonn — 380 commits
+- Claude (AI pair programmer) — 170 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Speed up the putts to about 1.5 s |
+| 2026-12-04 | Show a ball rolling round the clock drill on the chosen slope instead of long instructions |
 | 2026-12-04 | Give the app a dark mode that follows the phone, with an Auto, Light and Dark switch in the account menu |
 | 2026-12-04 | Split the profile score mix by par 3s, 4s and 5s and show where the strokes go |
 | 2026-12-04 | Give the profile score chart real round dots, a smooth trend and quick range chips |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Show the clock drill's aim picture at 3 and 9 o'clock for the chosen length and slope |
 | 2026-12-04 | Measure the clock drill slope in percent and redraw the aim pictures with a dotted aim line |
 | 2026-12-04 | Turn the clock drill into a slope drill with aim tips and a phone slope meter, and fold away practice history |
-| 2026-12-04 | Keep the tournament tabs out of the back history and separate the Manage sections |
-| 2026-12-04 | Give the live round the whole screen and tidy the top bar, home and profile |
 <!-- activity:end -->
 
 <br>
