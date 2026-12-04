@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**455 commits** since 2026-02-02 · **158** in the last 30 days · last updated 2026-12-04
+**458 commits** since 2026-02-02 · **161** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 372 commits
-- Claude (AI pair programmer) — 165 commits
+- jnilssonn — 375 commits
+- Claude (AI pair programmer) — 167 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Split the profile score mix by par 3s, 4s and 5s and show where the strokes go |
+| 2026-12-04 | Give the profile score chart real round dots, a smooth trend and quick range chips |
 | 2026-12-04 | Add a 3% slope to the clock drill and drop the confusing side label from the aim picture |
 | 2026-12-04 | Count the clock drill's aim in cup widths with half-cup marks |
 | 2026-12-04 | Show the clock drill's aim picture at 3 and 9 o'clock for the chosen length and slope |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Keep the tournament tabs out of the back history and separate the Manage sections |
 | 2026-12-04 | Give the live round the whole screen and tidy the top bar, home and profile |
 | 2026-12-03 | Give every tournament page the new card look, a Manage list with the next step on top, and a three-step way to create a tournament |
-| 2026-12-03 | Turn the clubhouse TV board into a light broadcast that cycles through leaderboard, course and side games |
-| 2026-12-03 | Split the profile into Overview, Stats and Rounds tabs with one card style throughout |
 <!-- activity:end -->
 
 <br>
