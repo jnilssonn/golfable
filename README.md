@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**478 commits** since 2026-02-02 · **181** in the last 30 days · last updated 2026-12-04
+**481 commits** since 2026-02-02 · **184** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 395 commits
-- Claude (AI pair programmer) — 176 commits
+- jnilssonn — 398 commits
+- Claude (AI pair programmer) — 178 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Show one next match per event on Home, a clearer TV header and a tidier results rail |
+| 2026-12-04 | Show knockouts and leagues on the TV board, follow page, Home and profile, and tell players about new results and opponents |
 | 2026-12-04 | Call the three-player points game Barracuda everywhere |
 | 2026-12-04 | Pick the game format from grouped cards with icons and short explanations |
 | 2026-12-04 | Run a tournament as a knockout or a league, with a bracket, a table and results players report themselves |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Show each practice drill as a moving picture with one line of rules, and fold its history into one line |
 | 2026-12-04 | Show where to aim from 3 o'clock once after Start in the clock drill, then only the rolling clock |
 | 2026-12-04 | Speed up the putts to about 1.5 s |
-| 2026-12-04 | Show a ball rolling round the clock drill on the chosen slope instead of long instructions |
-| 2026-12-04 | Give the app a dark mode that follows the phone, with an Auto, Light and Dark switch in the account menu |
 <!-- activity:end -->
 
 <br>
