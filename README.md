@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**446 commits** since 2026-02-02 · **149** in the last 30 days · last updated 2026-12-04
+**448 commits** since 2026-02-02 · **151** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 363 commits
-- Claude (AI pair programmer) — 159 commits
+- jnilssonn — 365 commits
+- Claude (AI pair programmer) — 160 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Keep the tournament tabs out of the back history and separate the Manage sections |
 | 2026-12-04 | Give the live round the whole screen and tidy the top bar, home and profile |
 | 2026-12-03 | Give every tournament page the new card look, a Manage list with the next step on top, and a three-step way to create a tournament |
 | 2026-12-03 | Turn the clubhouse TV board into a light broadcast that cycles through leaderboard, course and side games |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-03 | Turn the home page into four screens you swipe up through: friends on the course, your game and what's coming up |
 | 2026-12-03 | Show what to copy into Min Golf after a round, and keep your official handicap next to the Golfable one |
 | 2026-12-03 | Explain that putts per round counts every round, scaled to 18 holes |
-| 2026-12-03 | Let anyone follow a round live, see the groups on the course map and share a picture of the result |
 <!-- activity:end -->
 
 <br>
