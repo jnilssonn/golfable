@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**448 commits** since 2026-02-02 · **151** in the last 30 days · last updated 2026-12-04
+**455 commits** since 2026-02-02 · **158** in the last 30 days · last updated 2026-12-04
 
 **Contributors**
 
-- jnilssonn — 365 commits
-- Claude (AI pair programmer) — 160 commits
+- jnilssonn — 372 commits
+- Claude (AI pair programmer) — 165 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,16 +187,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Add a 3% slope to the clock drill and drop the confusing side label from the aim picture |
+| 2026-12-04 | Count the clock drill's aim in cup widths with half-cup marks |
+| 2026-12-04 | Show the clock drill's aim picture at 3 and 9 o'clock for the chosen length and slope |
+| 2026-12-04 | Measure the clock drill slope in percent and redraw the aim pictures with a dotted aim line |
+| 2026-12-04 | Turn the clock drill into a slope drill with aim tips and a phone slope meter, and fold away practice history |
 | 2026-12-04 | Keep the tournament tabs out of the back history and separate the Manage sections |
 | 2026-12-04 | Give the live round the whole screen and tidy the top bar, home and profile |
 | 2026-12-03 | Give every tournament page the new card look, a Manage list with the next step on top, and a three-step way to create a tournament |
 | 2026-12-03 | Turn the clubhouse TV board into a light broadcast that cycles through leaderboard, course and side games |
 | 2026-12-03 | Split the profile into Overview, Stats and Rounds tabs with one card style throughout |
-| 2026-12-03 | Fit the event tabs on one row and show which one is open |
-| 2026-12-03 | Make the main screens clearer: labelled menu and home, quieter lobby and save dialogs, tidier summary and stats |
-| 2026-12-03 | Turn the home page into four screens you swipe up through: friends on the course, your game and what's coming up |
-| 2026-12-03 | Show what to copy into Min Golf after a round, and keep your official handicap next to the Golfable one |
-| 2026-12-03 | Explain that putts per round counts every round, scaled to 18 holes |
 <!-- activity:end -->
 
 <br>
