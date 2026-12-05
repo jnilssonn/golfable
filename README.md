@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**489 commits** since 2026-02-02 · **192** in the last 30 days · last updated 2026-12-04
+**491 commits** since 2026-02-02 · **194** in the last 30 days · last updated 2026-12-05
 
 **Contributors**
 
-- jnilssonn — 406 commits
-- Claude (AI pair programmer) — 183 commits
+- jnilssonn — 407 commits
+- Claude (AI pair programmer) — 184 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-05 | Let match tournaments keep scorecards on a course and skip them in a simulator |
 | 2026-12-04 | Keep only the par key filled on the score pad; birdie and bogey show just their label |
 | 2026-12-04 | Ask for a course before starting a game once a club is picked |
 | 2026-12-04 | Offer playing a match in the app only on events played on a course, not in a simulator |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Show knockouts and leagues on the TV board, follow page, Home and profile, and tell players about new results and opponents |
 | 2026-12-04 | Call the three-player points game Barracuda everywhere |
 | 2026-12-04 | Pick the game format from grouped cards with icons and short explanations |
-| 2026-12-04 | Run a tournament as a knockout or a league, with a bracket, a table and results players report themselves |
 <!-- activity:end -->
 
 <br>
