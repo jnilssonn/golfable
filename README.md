@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**502 commits** since 2026-02-02 · **205** in the last 30 days · last updated 2026-12-05
+**504 commits** since 2026-02-02 · **207** in the last 30 days · last updated 2026-12-06
 
 **Contributors**
 
-- jnilssonn — 415 commits
-- Claude (AI pair programmer) — 189 commits
+- jnilssonn — 417 commits
+- Claude (AI pair programmer) — 190 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-06 | Show the tournament board on a TV by typing the event number at /tv, and keep the board awake and full screen |
 | 2026-12-05 | Give admins a GPS import page per country with a review queue, instead of loading every course in the browser |
 | 2026-12-05 | Measure distances on the hole map with a draggable line to the green |
 | 2026-12-05 | Show a pointer hand that presses and drags in the putting hint, so it reads as a drag |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-04 | Keep only the par key filled on the score pad; birdie and bogey show just their label |
 | 2026-12-04 | Ask for a course before starting a game once a club is picked |
 | 2026-12-04 | Offer playing a match in the app only on events played on a course, not in a simulator |
-| 2026-12-04 | Word the points hint for outdoor rounds too |
 <!-- activity:end -->
 
 <br>
