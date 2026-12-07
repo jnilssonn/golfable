@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**516 commits** since 2026-02-02 · **219** in the last 30 days · last updated 2026-12-07
+**520 commits** since 2026-02-02 · **223** in the last 30 days · last updated 2026-12-07
 
 **Contributors**
 
-- jnilssonn — 429 commits
-- Claude (AI pair programmer) — 195 commits
+- jnilssonn — 433 commits
+- Claude (AI pair programmer) — 196 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-07 | Tell a phone when its seat was opened on another device, and let it take the seat back |
 | 2026-12-07 | Keep a round on your account when you sign in part-way through it |
 | 2026-12-07 | Let the join box take game codes with letters, and drop empty email lines on the friends screen |
 | 2026-12-06 | Show the knockout bracket a round at a time on phones, with swipes that lock to one round |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-05 | Give admins a GPS import page per country with a review queue, instead of loading every course in the browser |
 | 2026-12-05 | Measure distances on the hole map with a draggable line to the green |
 | 2026-12-05 | Show a pointer hand that presses and drags in the putting hint, so it reads as a drag |
-| 2026-12-05 | Let players leave the scorecard for Home without ending the round |
 <!-- activity:end -->
 
 <br>
