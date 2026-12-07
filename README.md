@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**527 commits** since 2026-02-02 · **230** in the last 30 days · last updated 2026-12-07
+**530 commits** since 2026-02-02 · **233** in the last 30 days · last updated 2026-12-07
 
 **Contributors**
 
-- jnilssonn — 440 commits
-- Claude (AI pair programmer) — 199 commits
+- jnilssonn — 443 commits
+- Claude (AI pair programmer) — 200 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-07 | Say whether a round you leave still counts for you, and keep short rounds out of the handicap |
 | 2026-12-07 | Show event leaderboards in the server's order, with Stableford points, thru N and incomplete rounds |
 | 2026-12-07 | Let the TV board and TV start page fill a 4K screen instead of only 1080p |
 | 2026-12-07 | Keep groups started one at a time in the same round, and never start a group twice after a failed Start all |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-06 | Show the knockout bracket a round at a time on phones, with swipes that lock to one round |
 | 2026-12-06 | Show the bag club beside each shot while you drag on the hole map, and let two fingers zoom it |
 | 2026-12-06 | Show the tournament board on a TV by typing the event number at /tv, and keep the board awake and full screen |
-| 2026-12-06 | Show the GPS import as imported courses with a check-later list, and let the admin remove a wrong map |
 <!-- activity:end -->
 
 <br>
