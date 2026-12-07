@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**538 commits** since 2026-02-02 · **241** in the last 30 days · last updated 2026-12-07
+**540 commits** since 2026-02-02 · **243** in the last 30 days · last updated 2026-12-07
 
 **Contributors**
 
-- jnilssonn — 451 commits
-- Claude (AI pair programmer) — 203 commits
+- jnilssonn — 453 commits
+- Claude (AI pair programmer) — 204 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-07 | Give the profile Stats tab a season picker so each year's numbers stand on their own |
 | 2026-12-07 | Build the tournament player list with names and handicaps, and search any player |
 | 2026-12-07 | Let players enter a plus handicap, warn when hole details add up to more shots than the score, and fit the scorecard header on small phones |
 | 2026-12-07 | Tell a player when another phone changes their own score, with a way to keep theirs |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-07 | Keep groups started one at a time in the same round, and never start a group twice after a failed Start all |
 | 2026-12-07 | Tell a phone when its seat was opened on another device, and let it take the seat back |
 | 2026-12-07 | Keep a round on your account when you sign in part-way through it |
-| 2026-12-07 | Let the join box take game codes with letters, and drop empty email lines on the friends screen |
 <!-- activity:end -->
 
 <br>
