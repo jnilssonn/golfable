@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**522 commits** since 2026-02-02 · **225** in the last 30 days · last updated 2026-12-07
+**524 commits** since 2026-02-02 · **227** in the last 30 days · last updated 2026-12-07
 
 **Contributors**
 
-- jnilssonn — 435 commits
-- Claude (AI pair programmer) — 197 commits
+- jnilssonn — 437 commits
+- Claude (AI pair programmer) — 198 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-07 | Let the TV board and TV start page fill a 4K screen instead of only 1080p |
 | 2026-12-07 | Keep groups started one at a time in the same round, and never start a group twice after a failed Start all |
 | 2026-12-07 | Tell a phone when its seat was opened on another device, and let it take the seat back |
 | 2026-12-07 | Keep a round on your account when you sign in part-way through it |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-06 | Show the tournament board on a TV by typing the event number at /tv, and keep the board awake and full screen |
 | 2026-12-06 | Show the GPS import as imported courses with a check-later list, and let the admin remove a wrong map |
 | 2026-12-05 | Give admins a GPS import page per country with a review queue, instead of loading every course in the browser |
-| 2026-12-05 | Measure distances on the hole map with a draggable line to the green |
 <!-- activity:end -->
 
 <br>
