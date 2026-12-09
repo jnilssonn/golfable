@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**549 commits** since 2026-02-02 · **252** in the last 30 days · last updated 2026-12-09
+**552 commits** since 2026-02-02 · **255** in the last 30 days · last updated 2026-12-09
 
 **Contributors**
 
-- jnilssonn — 459 commits
-- Claude (AI pair programmer) — 209 commits
+- jnilssonn — 461 commits
+- Claude (AI pair programmer) — 211 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-09 | Match the guest's name button by its name, not its avatar initials, in the guest result test |
+| 2026-12-09 | Ask who you are in a popup when a player without an account opens a match tournament |
 | 2026-12-09 | Test that a player without an account can pick their name and enter their own match result |
 | 2026-12-09 | Let players without an account pick their name and enter their own match results |
 | 2026-12-09 | Label the group tables with games played and points columns |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-07 | Give the profile Stats tab a season picker so each year's numbers stand on their own |
 | 2026-12-07 | Build the tournament player list with names and handicaps, and search any player |
 | 2026-12-07 | Let players enter a plus handicap, warn when hole details add up to more shots than the score, and fit the scorecard header on small phones |
-| 2026-12-07 | Tell a player when another phone changes their own score, with a way to keep theirs |
-| 2026-12-07 | Say whether a round you leave still counts for you, and keep short rounds out of the handicap |
 <!-- activity:end -->
 
 <br>
