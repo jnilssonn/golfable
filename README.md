@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**544 commits** since 2026-02-02 · **247** in the last 30 days · last updated 2026-12-08
+**546 commits** since 2026-02-02 · **249** in the last 30 days · last updated 2026-12-09
 
 **Contributors**
 
-- jnilssonn — 456 commits
-- Claude (AI pair programmer) — 206 commits
+- jnilssonn — 457 commits
+- Claude (AI pair programmer) — 207 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-09 | Label the group tables with games played and points columns |
 | 2026-12-08 | Add a Rounds tool to Manage for saving, discarding and deleting event rounds |
 | 2026-12-07 | Show just the years and Total on the profile Stats picker |
 | 2026-12-07 | Give the profile Stats tab a season picker so each year's numbers stand on their own |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-07 | Say whether a round you leave still counts for you, and keep short rounds out of the handicap |
 | 2026-12-07 | Show event leaderboards in the server's order, with Stableford points, thru N and incomplete rounds |
 | 2026-12-07 | Let the TV board and TV start page fill a 4K screen instead of only 1080p |
-| 2026-12-07 | Keep groups started one at a time in the same round, and never start a group twice after a failed Start all |
 <!-- activity:end -->
 
 <br>
