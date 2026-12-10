@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**552 commits** since 2026-02-02 · **255** in the last 30 days · last updated 2026-12-09
+**554 commits** since 2026-02-02 · **257** in the last 30 days · last updated 2026-12-10
 
 **Contributors**
 
-- jnilssonn — 461 commits
-- Claude (AI pair programmer) — 211 commits
+- jnilssonn — 463 commits
+- Claude (AI pair programmer) — 212 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-10 | Put the group matches under Groups and the bracket under a Knockout tab, show last names in the groups, and post joined on a player's first visit |
 | 2026-12-09 | Match the guest's name button by its name, not its avatar initials, in the guest result test |
 | 2026-12-09 | Ask who you are in a popup when a player without an account opens a match tournament |
 | 2026-12-09 | Test that a player without an account can pick their name and enter their own match result |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-07 | Show just the years and Total on the profile Stats picker |
 | 2026-12-07 | Give the profile Stats tab a season picker so each year's numbers stand on their own |
 | 2026-12-07 | Build the tournament player list with names and handicaps, and search any player |
-| 2026-12-07 | Let players enter a plus handicap, warn when hole details add up to more shots than the score, and fit the scorecard header on small phones |
 <!-- activity:end -->
 
 <br>
