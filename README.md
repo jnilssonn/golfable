@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**559 commits** since 2026-02-02 · **262** in the last 30 days · last updated 2026-12-10
+**561 commits** since 2026-02-02 · **264** in the last 30 days · last updated 2026-12-10
 
 **Contributors**
 
-- jnilssonn — 468 commits
-- Claude (AI pair programmer) — 215 commits
+- jnilssonn — 470 commits
+- Claude (AI pair programmer) — 216 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-10 | Let the AI coach card on your profile fold away to just your focus |
 | 2026-12-10 | Say unknown when the API version can't be read |
 | 2026-12-10 | Show the app and API versions at the bottom of the account menu |
 | 2026-12-10 | Spell out Semi-final and Quarter-final on the bracket's round chips when they fit |
@@ -196,7 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-09 | Test that a player without an account can pick their name and enter their own match result |
 | 2026-12-09 | Let players without an account pick their name and enter their own match results |
 | 2026-12-09 | Label the group tables with games played and points columns |
-| 2026-12-08 | Add a Rounds tool to Manage for saving, discarding and deleting event rounds |
 <!-- activity:end -->
 
 <br>
