@@ -173,12 +173,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**563 commits** since 2026-02-02 · **266** in the last 30 days · last updated 2026-12-11
+**566 commits** since 2026-02-02 · **269** in the last 30 days · last updated 2026-12-11
 
 **Contributors**
 
-- jnilssonn — 472 commits
-- Claude (AI pair programmer) — 217 commits
+- jnilssonn — 473 commits
+- Claude (AI pair programmer) — 219 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -187,6 +187,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-11 | Make the max handicap row in Manage shorter |
+| 2026-12-11 | Let organizers set a max handicap for a tournament |
 | 2026-12-11 | Show badges, a title and an avatar ring on your profile, with one card for what a round unlocked |
 | 2026-12-10 | Let the AI coach card on your profile fold away to just your focus |
 | 2026-12-10 | Say unknown when the API version can't be read |
@@ -195,8 +197,6 @@ automatically from the development repository on every release.
 | 2026-12-10 | Put the group matches under Groups and the bracket under a Knockout tab, show last names in the groups, and post joined on a player's first visit |
 | 2026-12-09 | Match the guest's name button by its name, not its avatar initials, in the guest result test |
 | 2026-12-09 | Ask who you are in a popup when a player without an account opens a match tournament |
-| 2026-12-09 | Test that a player without an account can pick their name and enter their own match result |
-| 2026-12-09 | Let players without an account pick their name and enter their own match results |
 <!-- activity:end -->
 
 <br>
