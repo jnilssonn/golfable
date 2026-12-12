@@ -16,7 +16,7 @@ and actually learning something from the rounds you play.
 <br>
 
 <img src="screenshots/home.png" width="230" alt="Home screen">&nbsp;&nbsp;
-<img src="screenshots/scorecard.png" width="230" alt="Live scorecard">&nbsp;&nbsp;
+<img src="screenshots/scorecard-gps.png" width="230" alt="Live scorecard with GPS distance">&nbsp;&nbsp;
 <img src="screenshots/round-summary.png" width="230" alt="Round summary">
 
 </div>
@@ -64,8 +64,8 @@ or typing the game code. **Guests can play without an account**, and if they sig
 round is still theirs.
 
 <div align="center">
-<img src="screenshots/new-game.png" width="230" alt="New game setup">&nbsp;&nbsp;
-<img src="screenshots/club-picker.png" width="230" alt="Club picker">&nbsp;&nbsp;
+<img src="screenshots/new-game.png" width="230" alt="New game setup with friends invited">&nbsp;&nbsp;
+<img src="screenshots/format-picker.png" width="230" alt="Game format picker">&nbsp;&nbsp;
 <img src="screenshots/invite-qr.png" width="230" alt="Invite by QR code">
 </div>
 
@@ -90,9 +90,10 @@ One tap per hole, live totals for everyone, and the full 18-hole card one tab aw
 keeps score, everybody's card is always up to date.
 
 <div align="center">
-<img src="screenshots/player-setup.png" width="230" alt="Player setup with advanced tracking">&nbsp;&nbsp;
-<img src="screenshots/scorecard.png" width="230" alt="Scorecard hole 15">&nbsp;&nbsp;
-<img src="screenshots/live-scorecard-grid.png" width="230" alt="Live scorecard grid">
+<img src="screenshots/scorecard-gps.png" width="230" alt="Scorecard on hole 15">&nbsp;&nbsp;
+<img src="screenshots/scorecard-gps-dark.png" width="230" alt="Scorecard in dark mode">&nbsp;&nbsp;
+<img src="screenshots/live-scorecard-grid.png" width="230" alt="Full scorecard grid">
+<br><sub>The middle picture is the same scorecard in dark mode.</sub>
 </div>
 
 - **Play holes in any order.** Jump to any hole, skip ahead and come back. Handy for shotgun starts or when the group in front is slow.
@@ -119,6 +120,11 @@ usually comes up short, take the 6". On the hole map it suggests a club for each
 > so far. Where a hole is missing, Golfable draws a simple green, fairway and tee instead. There
 > are no per-tee lengths or yardage books.
 
+<div align="center">
+<img src="screenshots/hole-map.png" width="230" alt="Hole map with distances and a club tip">&nbsp;&nbsp;
+<img src="screenshots/share-position.png" width="230" alt="Asking before sharing the group position">
+<br><sub>Left: the hole map with front, middle and back distances and a club tip. Right: players are asked before their group shows on the live map.</sub>
+</div>
 <br>
 
 ## Track your game, if you want to
@@ -129,9 +135,9 @@ penalties and putts. It's optional for each player and each hole, and it never s
 someone who just wants to keep score. It warns you if the numbers don't add up for the hole.
 
 <div align="center">
-<img src="screenshots/tracking-tee-shot.png" width="230" alt="Tee shot tracking">&nbsp;&nbsp;
-<img src="screenshots/tracking-approach.png" width="230" alt="Approach tracking">&nbsp;&nbsp;
-<img src="screenshots/tracking-putting.png" width="230" alt="Putting tracking">
+<img src="screenshots/tracking-1.png" width="230" alt="Tracking a hole">&nbsp;&nbsp;
+<img src="screenshots/stats-approach.png" width="230" alt="Where approach shots finish">&nbsp;&nbsp;
+<img src="screenshots/stats-putting.png" width="230" alt="Putting stats">
 </div>
 
 <br>
@@ -144,8 +150,8 @@ strokes (three-putts, missed up-and-downs, bogeys with a short iron in hand…).
 
 <div align="center">
 <img src="screenshots/round-summary.png" width="230" alt="Round summary">&nbsp;&nbsp;
-<img src="screenshots/round-breakdown.png" width="230" alt="Score breakdown">&nbsp;&nbsp;
-<img src="screenshots/round-big5.png" width="230" alt="The Big 5">
+<img src="screenshots/summary-the-big-5.png" width="230" alt="The Big 5">&nbsp;&nbsp;
+<img src="screenshots/summary-vibes.png" width="230" alt="Vibes and score breakdown">
 </div>
 
 - **Share a recap image** of the round to your group chat.
@@ -164,8 +170,15 @@ the green, and your average putts.
 
 <div align="center">
 <img src="screenshots/profile.png" width="230" alt="Player profile">&nbsp;&nbsp;
-<img src="screenshots/profile-trend.png" width="230" alt="Score over time and breakdown">&nbsp;&nbsp;
-<img src="screenshots/profile-insights.png" width="230" alt="Advanced insights per club">
+<img src="screenshots/profile-stats.png" width="230" alt="Stats with year picker and score over time">&nbsp;&nbsp;
+<img src="screenshots/ai-coach.png" width="230" alt="AI Coach">
+</div>
+
+<div align="center">
+<img src="screenshots/trophies.png" width="230" alt="Badges, titles and rings">&nbsp;&nbsp;
+<img src="screenshots/profile-dark.png" width="230" alt="Profile in dark mode">&nbsp;&nbsp;
+<img src="screenshots/friends.png" width="230" alt="Friends">
+<br><sub>The middle picture is the profile in dark mode.</sub>
 </div>
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
@@ -184,6 +197,12 @@ Open the app and swipe down through four screens: **Play** (start or join a game
 course** (friends playing right now), **Your game** (your latest form) and **Coming up** (your
 next tournament rounds and matches). New players get a short, skippable setup the first time.
 
+<div align="center">
+<img src="screenshots/home-2-dark.png" width="230" alt="Friends on the course, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/home-3.png" width="230" alt="Your game">&nbsp;&nbsp;
+<img src="screenshots/home-4.png" width="230" alt="Coming up">
+<br><sub>"On the course" is shown in dark mode.</sub>
+</div>
 <br>
 
 ## Practice with a purpose
@@ -197,6 +216,10 @@ it remembers every session so you can see yourself getting better.
 
 The AI Coach points you to the drill that fits your weak spot.
 
+<div align="center">
+<img src="screenshots/practice.png" width="230" alt="Practice drills">&nbsp;&nbsp;
+<img src="screenshots/clock-drill.png" width="230" alt="The Clock drill">
+</div>
 <br>
 
 ## Follow along and put it on the TV
@@ -204,6 +227,16 @@ The AI Coach points you to the drill that fits your weak spot.
 - **Follow link.** Anyone with the link can watch a round or a tournament live, no account needed. They can't touch the scores.
 - **Where's everyone?** Players can choose to show their group's position on the course map. It's off unless you switch it on, and positions are deleted when the round is saved.
 - **Show on TV.** Open golfable on the TV's own web browser, go to `/tv`, type the tournament number, and the leaderboard fills the screen. It keeps the screen awake and looks sharp on 4K TVs. (There's no Chromecast or AirPlay casting.)
+
+<div align="center">
+<img src="screenshots/follow.png" width="230" alt="Follow page leaderboard">&nbsp;&nbsp;
+<img src="screenshots/follow-map.png" width="230" alt="Follow page map with group positions">
+</div>
+
+<div align="center">
+<img src="screenshots/tv-course.png" width="720" alt="Tournament board on a TV, with groups on the course map">
+<br><sub>The TV board turns between the leaderboard, the groups on the course and the side games.</sub>
+</div>
 
 <br>
 
@@ -220,9 +253,9 @@ Pick a starting point and change anything you like:
 | **Barracuda**, **Pairs day** and **Team scramble** days | |
 
 <div align="center">
-<img src="screenshots/new-event.png" width="230" alt="Create a tournament">&nbsp;&nbsp;
-<img src="screenshots/event-dashboard.png" width="230" alt="Tournament dashboard">&nbsp;&nbsp;
-<img src="screenshots/event-groups.png" width="230" alt="Roster and groups">
+<img src="screenshots/new-event.png" width="230" alt="Pick what you are planning">&nbsp;&nbsp;
+<img src="screenshots/event-leaderboard.png" width="230" alt="Golf trip leaderboard">&nbsp;&nbsp;
+<img src="screenshots/trip-groups.png" width="230" alt="Groups and codes">
 </div>
 
 <br>
@@ -233,9 +266,9 @@ its own live scorecard. The leaderboard updates hole by hole, shows how far each
 played, and a chart shows who's climbing and who's fading.
 
 <div align="center">
-<img src="screenshots/event-leaderboard.png" width="230" alt="Tournament leaderboard">&nbsp;&nbsp;
-<img src="screenshots/event-trends.png" width="230" alt="Standings trend">&nbsp;&nbsp;
-<img src="screenshots/event-big-board.png" width="230" alt="Big board view">
+<img src="screenshots/season.png" width="230" alt="Weekly group standings">&nbsp;&nbsp;
+<img src="screenshots/bracket.png" width="230" alt="Knockout bracket">&nbsp;&nbsp;
+<img src="screenshots/league.png" width="230" alt="League table">
 </div>
 
 <br>
@@ -249,6 +282,12 @@ Score it on points per round, Stableford points or total strokes, count only you
 organiser can correct it. On a course you can play the match in the app; in a simulator you just
 type the final result (like "2 up" or 18–19 points).
 
+<div align="center">
+<img src="screenshots/bracket-dark.png" width="230" alt="Bracket in dark mode">&nbsp;&nbsp;
+<img src="screenshots/event-sidegames.png" width="230" alt="Side games">&nbsp;&nbsp;
+<img src="screenshots/event-activity.png" width="230" alt="Event activity feed">
+<br><sub>The bracket in dark mode, side games, and the event feed.</sub>
+</div>
 <br>
 
 **Organiser tools** live on one page:
