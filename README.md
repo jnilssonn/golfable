@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**573 commits** since 2026-02-02 · **276** in the last 30 days · last updated 2026-12-12
+**577 commits** since 2026-02-02 · **280** in the last 30 days · last updated 2026-12-12
 
 **Contributors**
 
-- jnilssonn — 480 commits
-- Claude (AI pair programmer) — 223 commits
+- jnilssonn — 484 commits
+- Claude (AI pair programmer) — 224 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-12 | Swipe sideways between the profile tabs with the same snap scrolling as the homepage |
+| 2026-12-12 | Revert "Swipe left or right on the profile to move between Overview, Stats and Rounds" |
+| 2026-12-12 | Revert "Make the profile tab swipe follow the finger without stutter and turn on a quick flick" |
 | 2026-12-12 | Make the profile tab swipe follow the finger without stutter and turn on a quick flick |
 | 2026-12-12 | Swipe left or right on the profile to move between Overview, Stats and Rounds |
 | 2026-12-12 | Show no title until you earn one, instead of a free random title |
@@ -335,9 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-11 | Make the max handicap row in Manage shorter |
 | 2026-12-11 | Let organizers set a max handicap for a tournament |
 | 2026-12-11 | Show badges, a title and an avatar ring on your profile, with one card for what a round unlocked |
-| 2026-12-10 | Let the AI coach card on your profile fold away to just your focus |
-| 2026-12-10 | Say unknown when the API version can't be read |
-| 2026-12-10 | Show the app and API versions at the bottom of the account menu |
 <!-- activity:end -->
 
 <br>
