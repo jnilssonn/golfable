@@ -40,19 +40,18 @@ it opens like a normal app. Nothing to download from an app store.
 
 ## At a glance
 
-| ✅ You get | ❌ You don't get (yet) |
-|---|---|
-| A shared live scorecard for up to 4 players per group | An app in the App Store or Google Play (it's a web app you add to your home screen) |
-| 8 game formats, from stroke play to scramble and foursome | An official handicap: Golfable keeps its own estimate, the *Golfable HCP* |
-| Every golf club in Sweden in the course list | Courses outside Sweden in the list (you can still play without picking a course) |
-| GPS distances to the green on courses that are mapped | GPS on every course: only about a third of Swedish courses are mapped so far |
-| Optional shot tracking, stats and an AI coach | Strokes gained, swing video analysis or launch monitor imports |
-| Tournaments, golf trips, weekly groups, knockouts and leagues | Money games, bets or skins |
-| A live follow link for friends at home and a leaderboard for the TV | Push notifications when the app is closed |
-| Practice drills for putting, chipping and the range | Offline play: the scorecard needs a mobile connection |
-| Badges, titles and avatar rings you earn by playing | Other languages: the app is in English only |
+- 📱 **A shared live scorecard** for your whole group, on every phone at once
+- ⛳ **8 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- 🇸🇪 **Every golf club in Sweden** ready in the course list
+- 📍 **GPS distances** to the front, middle and back of the green, with a club tip
+- 📊 **Shot tracking, deep stats and an AI coach** that tells you what to practise
+- 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
+- 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
+- 🎯 **Practice drills** for putting, chipping and the range
+- 🥇 **Badges, titles and avatar rings** you earn by playing
+- 🌙 **Light and dark mode**
 
-More detail on each of these below, and a full list of what's missing at the end.
+More on each of these below.
 
 <br>
 
@@ -115,10 +114,8 @@ silly number from the car park.
 Fill in your bag's distances and Golfable adds a **club tip**: "148 m to the middle, your 7-iron
 usually comes up short, take the 6". On the hole map it suggests a club for each shot as you drag.
 
-> **Good to know:** the maps come from OpenStreetMap, a free map made by volunteers. Golfable
-> never uses satellite photos, only its own drawings. Around a third of Swedish courses are mapped
-> so far. Where a hole is missing, Golfable draws a simple green, fairway and tee instead. There
-> are no per-tee lengths or yardage books.
+The course maps are Golfable's own clean drawings of the holes, built from OpenStreetMap, and new
+courses are added all the time.
 
 <div align="center">
 <img src="screenshots/hole-map.png" width="230" alt="Hole map with distances and a club tip">&nbsp;&nbsp;
@@ -156,7 +153,7 @@ strokes (three-putts, missed up-and-downs, bogeys with a short iron in hand…).
 
 - **Share a recap image** of the round to your group chat.
 - **Email the scorecard** to yourself with one tap.
-- **Register it in Min Golf quickly.** A helper lays out exactly what to type into Min Golf's manual round form, and keeps a list of rounds you haven't registered yet. (Golfable can't send rounds to Min Golf for you, see below.)
+- **Register it in Min Golf quickly.** A helper lays out exactly what to type into Min Golf's manual round form, and keeps a list of rounds you haven't registered yet.
 - **New badges** you unlocked in the round show up on one card.
 
 <br>
@@ -182,8 +179,8 @@ the green, and your average putts.
 </div>
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
-- **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned only, nobody gets one for free.
-- **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too). Rounds shorter than 9 holes don't count. You can also type in your official handicap to show beside it.
+- **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out.
+- **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too). You can also type in your official handicap to show beside it.
 - **My Bag.** The clubs you actually carry, with carry and total distances, so tracking and the club tip only offer those.
 - **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game. You can hide your own live rounds from friends.
 - **Your history.** Every round is saved. Remove the ones you don't want to keep.
@@ -226,7 +223,7 @@ The AI Coach points you to the drill that fits your weak spot.
 
 - **Follow link.** Anyone with the link can watch a round or a tournament live, no account needed. They can't touch the scores.
 - **Where's everyone?** Players can choose to show their group's position on the course map. It's off unless you switch it on, and positions are deleted when the round is saved.
-- **Show on TV.** Open golfable on the TV's own web browser, go to `/tv`, type the tournament number, and the leaderboard fills the screen. It keeps the screen awake and looks sharp on 4K TVs. (There's no Chromecast or AirPlay casting.)
+- **Show on TV.** Open golfable on the TV's own web browser, go to `/tv`, type the tournament number, and the leaderboard fills the screen. It keeps the screen awake and looks sharp on 4K TVs.
 
 <div align="center">
 <img src="screenshots/follow.png" width="230" alt="Follow page leaderboard">&nbsp;&nbsp;
@@ -308,28 +305,6 @@ type the final result (like "2 up" or 18–19 points).
 </td>
 </tr>
 </table>
-
-<br>
-
-## What Golfable doesn't do (yet)
-
-Being straight about the gaps, so nobody is surprised on the first tee:
-
-- **No official handicap.** The Golfable HCP is the app's own estimate. It doesn't use course or slope ratings and isn't a WHS handicap. Golfable isn't connected to the Swedish Golf Federation, so rounds don't reach Min Golf by themselves. The Min Golf helper makes typing them in quick, and Golfable never asks for your Golf-ID or password.
-- **No app store app.** It's a web app. Add it to your home screen from the browser and it opens like an app.
-- **No push notifications.** Friend requests, game invites and news show up while the app is open, not on a locked phone.
-- **Needs a connection.** Scores are shared live, so the scorecard needs mobile data. Short drops are fine, but there's no offline mode.
-- **Courses are Swedish only.** Outside Sweden you can still keep score without picking a course.
-- **GPS on mapped courses only,** about a third of Swedish courses so far, and no choice of tees or per-tee lengths.
-- **Sign in with Google only.** Or play as a guest with no account. Apple and email sign-in aren't there yet.
-- **Simulator rounds aren't tracked hole by hole.** For simulator matches you type in the end result.
-- **Up to 4 players per group,** and Barracuda is for exactly 3.
-- **No money games, bets or skins.**
-- **No smartwatch app, launch monitor import (TrackMan, FlightScope), swing video analysis or strokes gained.**
-- **English only.**
-
-Want one of these? [Suggest it](https://github.com/jnilssonn/golfable/issues/new?template=feature_request.yml).
-Most of what's in Golfable started as someone asking.
 
 <br>
 
