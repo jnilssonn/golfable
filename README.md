@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**570 commits** since 2026-02-02 · **273** in the last 30 days · last updated 2026-12-12
+**573 commits** since 2026-02-02 · **276** in the last 30 days · last updated 2026-12-12
 
 **Contributors**
 
-- jnilssonn — 477 commits
-- Claude (AI pair programmer) — 221 commits
+- jnilssonn — 480 commits
+- Claude (AI pair programmer) — 223 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-12 | Make the profile tab swipe follow the finger without stutter and turn on a quick flick |
+| 2026-12-12 | Swipe left or right on the profile to move between Overview, Stats and Rounds |
 | 2026-12-12 | Show no title until you earn one, instead of a free random title |
 | 2026-12-11 | Keep chip and bunker shots apart and show the new badges, sand saves and diamond ring |
 | 2026-12-11 | Make the max handicap row in Manage shorter |
@@ -336,8 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-10 | Let the AI coach card on your profile fold away to just your focus |
 | 2026-12-10 | Say unknown when the API version can't be read |
 | 2026-12-10 | Show the app and API versions at the bottom of the account menu |
-| 2026-12-10 | Spell out Semi-final and Quarter-final on the bracket's round chips when they fit |
-| 2026-12-10 | Put the group matches under Groups and the bracket under a Knockout tab, show last names in the groups, and post joined on a player's first visit |
 <!-- activity:end -->
 
 <br>
