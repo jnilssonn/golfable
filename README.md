@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**581 commits** since 2026-02-02 · **284** in the last 30 days · last updated 2026-12-13
+**583 commits** since 2026-02-02 · **286** in the last 30 days · last updated 2026-12-13
 
 **Contributors**
 
-- jnilssonn — 488 commits
-- Claude (AI pair programmer) — 226 commits
+- jnilssonn — 490 commits
+- Claude (AI pair programmer) — 227 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-13 | Download GPS maps for big countries area by area, with Stop and Continue |
 | 2026-12-13 | Keep the profile page from scrolling sideways and past its content after the tab swipe |
 | 2026-12-12 | Move the profile tab pill to the new tab in one quick slide instead of dragging it along with the finger |
 | 2026-12-12 | Swipe sideways between the profile tabs with the same snap scrolling as the homepage |
@@ -337,7 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-12 | Swipe left or right on the profile to move between Overview, Stats and Rounds |
 | 2026-12-12 | Show no title until you earn one, instead of a free random title |
 | 2026-12-11 | Keep chip and bunker shots apart and show the new badges, sand saves and diamond ring |
-| 2026-12-11 | Make the max handicap row in Manage shorter |
 <!-- activity:end -->
 
 <br>
