@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**588 commits** since 2026-02-02 · **291** in the last 30 days · last updated 2026-12-16
+**592 commits** since 2026-02-02 · **295** in the last 30 days · last updated 2026-12-16
 
 **Contributors**
 
-- jnilssonn — 494 commits
-- Claude (AI pair programmer) — 230 commits
+- jnilssonn — 495 commits
+- Claude (AI pair programmer) — 233 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-16 | Keep the browser console free of security policy warnings from form checks |
+| 2026-12-16 | Add browser security headers to the web app |
+| 2026-12-16 | Players can delete their account, and turn off or clear the AI coach |
 | 2026-12-16 | Ship the Lottie animations with the app instead of loading them from lottie.host |
 | 2026-12-16 | Fonts and animations load from the app itself, and players can download their own data |
 | 2026-12-13 | Say on the GPS import page that complete OpenStreetMap courses are trusted and added |
@@ -335,9 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-13 | Keep the profile page from scrolling sideways and past its content after the tab swipe |
 | 2026-12-12 | Move the profile tab pill to the new tab in one quick slide instead of dragging it along with the finger |
 | 2026-12-12 | Swipe sideways between the profile tabs with the same snap scrolling as the homepage |
-| 2026-12-12 | Revert "Swipe left or right on the profile to move between Overview, Stats and Rounds" |
-| 2026-12-12 | Revert "Make the profile tab swipe follow the finger without stutter and turn on a quick flick" |
-| 2026-12-12 | Make the profile tab swipe follow the finger without stutter and turn on a quick flick |
 <!-- activity:end -->
 
 <br>
