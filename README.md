@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**594 commits** since 2026-02-02 · **297** in the last 30 days · last updated 2026-12-17
+**596 commits** since 2026-02-02 · **299** in the last 30 days · last updated 2026-12-17
 
 **Contributors**
 
-- jnilssonn — 497 commits
-- Claude (AI pair programmer) — 234 commits
+- jnilssonn — 499 commits
+- Claude (AI pair programmer) — 235 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-17 | Let players suggest a course the club search can't find |
 | 2026-12-17 | Let the group save a round without a late joiner who has too few holes |
 | 2026-12-16 | Keep the browser console free of security policy warnings from form checks |
 | 2026-12-16 | Add browser security headers to the web app |
@@ -337,7 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-13 | Say on the GPS import page that complete OpenStreetMap courses are trusted and added |
 | 2026-12-13 | Download GPS maps for big countries area by area, with Stop and Continue |
 | 2026-12-13 | Keep the profile page from scrolling sideways and past its content after the tab swipe |
-| 2026-12-12 | Move the profile tab pill to the new tab in one quick slide instead of dragging it along with the finger |
 <!-- activity:end -->
 
 <br>
