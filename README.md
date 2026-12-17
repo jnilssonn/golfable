@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**609 commits** since 2026-02-02 · **312** in the last 30 days · last updated 2026-12-17
+**611 commits** since 2026-02-02 · **314** in the last 30 days · last updated 2026-12-17
 
 **Contributors**
 
-- jnilssonn — 512 commits
-- Claude (AI pair programmer) — 241 commits
+- jnilssonn — 514 commits
+- Claude (AI pair programmer) — 242 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -328,6 +328,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-17 | Add Wolf: the rotating wolf picks a partner or goes alone on the scorecard, and points share the pot |
 | 2026-12-17 | Add Nassau: play for a pot with three prizes for the front nine, back nine and round |
 | 2026-12-17 | Add Skins: play for a pot with a buy-in, see what each hole is worth and settle up after the round |
 | 2026-12-17 | Add a Simple shot tracking level: fairway, putts, chips and penalties in one quick sheet |
@@ -337,7 +338,6 @@ automatically from the development repository on every release.
 | 2026-12-16 | Players can see each other's profile and handicap, while rounds stay with friends unless opened up in the new Privacy settings |
 | 2026-12-16 | Add browser security headers to the web app |
 | 2026-12-16 | Add privacy policy and terms pages, and a 13+ line where players create an account |
-| 2026-12-16 | Players can delete their account, and turn off or clear the AI coach |
 <!-- activity:end -->
 
 <br>
