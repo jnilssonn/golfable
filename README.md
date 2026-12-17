@@ -314,12 +314,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**599 commits** since 2026-02-02 · **302** in the last 30 days · last updated 2026-12-17
+**602 commits** since 2026-02-02 · **305** in the last 30 days · last updated 2026-12-17
 
 **Contributors**
 
-- jnilssonn — 502 commits
-- Claude (AI pair programmer) — 236 commits
+- jnilssonn — 505 commits
+- Claude (AI pair programmer) — 238 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -331,13 +331,13 @@ automatically from the development repository on every release.
 | 2026-12-17 | Let players suggest a course the club search can't find |
 | 2026-12-17 | Let the group save a round without a late joiner who has too few holes |
 | 2026-12-16 | Keep the browser console free of security policy warnings from form checks |
+| 2026-12-16 | Players can see each other's profile and handicap, while rounds stay with friends unless opened up in the new Privacy settings |
 | 2026-12-16 | Add browser security headers to the web app |
 | 2026-12-16 | Add privacy policy and terms pages, and a 13+ line where players create an account |
 | 2026-12-16 | Players can delete their account, and turn off or clear the AI coach |
 | 2026-12-16 | Ship the Lottie animations with the app instead of loading them from lottie.host |
 | 2026-12-16 | Fonts and animations load from the app itself, and players can download their own data |
 | 2026-12-13 | Say on the GPS import page that complete OpenStreetMap courses are trusted and added |
-| 2026-12-13 | Download GPS maps for big countries area by area, with Stop and Continue |
 <!-- activity:end -->
 
 <br>
