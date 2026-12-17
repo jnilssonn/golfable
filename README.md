@@ -41,14 +41,16 @@ it opens like a normal app. Nothing to download from an app store.
 ## At a glance
 
 - 📱 **A shared live scorecard** for your whole group, on every phone at once
-- ⛳ **8 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- ⛳ **12 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
-- 📊 **Shot tracking, deep stats and an AI coach** that tells you what to practise
+- 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
 - 🎯 **Practice drills** for putting, chipping and the range
 - 🥇 **Badges, titles and avatar rings** you earn by playing
+- 🔒 **Your data, your call**: privacy settings, download your data, delete your account
 - 🌙 **Light and dark mode**
 
 More on each of these below.
@@ -61,6 +63,9 @@ Pick how many players, a game format and a course, then tap **Let's play**. The 
 every golf club in Sweden, with your favourites at the top. Friends join by scanning the QR code
 or typing the game code. **Guests can play without an account**, and if they sign in later the
 round is still theirs.
+
+Can't find your course? **Suggest it** right from the search. Tell us the name and the town, and
+you get a note in the app when it's been added. You can still play straight away and type par by hand.
 
 <div align="center">
 <img src="screenshots/new-game.png" width="230" alt="New game setup with friends invited">&nbsp;&nbsp;
@@ -78,8 +83,41 @@ round is still theirs.
 | Head to head | **Match play** (one on one, win the most holes) · **Barracuda** (three players share points on every hole) |
 | Teams | **Scramble** (everyone plays from the best shot) · **Best ball** (own ball, best score on the hole counts) |
 | Pairs sharing one ball | **Greensome** (both drive, pick one, then take turns) · **Foursome** (take turns from the tee) |
+| Play for a pot | **Skins** · **Nassau** · **Wolf** · **Bingo Bango Bongo** (more on these below) |
 
 Team handicaps are worked out for you using the usual allowances, and you can change them.
+
+<div align="center">
+<img src="screenshots/suggest-course.png" width="230" alt="Suggesting a course the search can't find">
+<br><sub>A course that isn't in the list yet can be suggested from the search.</sub>
+</div>
+
+<br>
+
+## Play for a pot
+
+Fancy a little something on the round? Pick one of the **Play for a pot** formats, choose what
+everyone puts in (20, 50, 100 kr or your own amount), and the format decides how the pot is
+shared out. The scorecard shows how the pot stands as you play, and when the round is saved you
+get a **settle-up list** with the fewest payments that square everyone. Tick them off as
+**Paid**.
+
+| Format | How the pot is won |
+|---|---|
+| **Skins** | Every hole is worth a share of the pot. Win a hole alone to take it; a tie carries it on to the next hole. |
+| **Nassau** | Three prizes: the front nine, the back nine and the whole round. A tied nine moves its prize to the round. |
+| **Wolf** | Four players. The wolf picks a partner after the tee shots, or goes alone for more points. Points share the pot. |
+| **Bingo Bango Bongo** | Three points a hole: first on the green, closest to the pin, first in the hole. Points share the pot. |
+
+Golfable only keeps count. It never holds or moves money, and the amounts are only shown to the
+players in the round, never on a follow link or the TV.
+
+<div align="center">
+<img src="screenshots/pot-formats.png" width="230" alt="The Play for a pot formats in the format picker">&nbsp;&nbsp;
+<img src="screenshots/pot-setup-dark.png" width="230" alt="Choosing the buy-in, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/pot-settle-up.png" width="230" alt="The pot and the settle-up list after a Skins round">
+<br><sub>The format picker, the buy-in (in dark mode), and the pot and settle-up after a Skins round.</sub>
+</div>
 
 <br>
 
@@ -101,6 +139,7 @@ keeps score, everybody's card is always up to date.
 - **Honest about bad signal.** If a score can't be sent, the app says so and lets you try again. Nothing is lost silently.
 - **Vibes.** Add a drink or an emoji to a hole. It shows up in the round summary.
 - **9 or 18 holes.** Short rounds work too. Every hole needs a score before a round can be finished.
+- **Late joiners.** If someone joined late and has too few holes for a round of their own, the group can still save the round without them. The summary says whose round wasn't saved.
 
 <br>
 
@@ -126,15 +165,19 @@ courses are added all the time.
 
 ## Track your game, if you want to
 
-Turn on **Advanced tracking** for any player and Golfable asks a few quick questions after each
-hole: where the tee shot went and with which club, how the approach went, chips, bunker shots,
-penalties and putts. It's optional for each player and each hole, and it never slows down
-someone who just wants to keep score. It warns you if the numbers don't add up for the hole.
+Each player picks how much to track: **Off**, **Simple** or **Advanced**.
+
+- **Simple** is one quick sheet after your score: fairway yes or no, putts, chips and bunker shots, and penalties. A few taps a hole, and greens in regulation are worked out for you.
+- **Advanced** asks a bit more: where the tee shot went and with which club, how the approach went, putt lengths, and why each penalty happened.
+
+Both feed the stats on your profile. It's optional for each player and each hole, and it never
+slows down someone who just wants to keep score. It warns you if the numbers don't add up for the hole.
 
 <div align="center">
-<img src="screenshots/tracking-1.png" width="230" alt="Tracking a hole">&nbsp;&nbsp;
-<img src="screenshots/stats-approach.png" width="230" alt="Where approach shots finish">&nbsp;&nbsp;
+<img src="screenshots/simple-tracking.png" width="230" alt="Simple tracking: fairway, putts, chips and penalties">&nbsp;&nbsp;
+<img src="screenshots/tracking-1.png" width="230" alt="Advanced tracking of a hole">&nbsp;&nbsp;
 <img src="screenshots/stats-putting.png" width="230" alt="Putting stats">
+<br><sub>Left: the Simple sheet. Middle: Advanced tracking. Right: putting stats.</sub>
 </div>
 
 <br>
@@ -179,12 +222,32 @@ the green, and your average putts.
 </div>
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
-- **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out.
+- **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out: get up and down from the sand ten times to become the **Sandman**, or keep beating your handicap by a mile and you may find yourself called the **Sandbagger** 🕵️.
 - **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too). You can also type in your official handicap to show beside it.
 - **My Bag.** The clubs you actually carry, with carry and total distances, so tracking and the club tip only offer those.
-- **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game. You can hide your own live rounds from friends.
+- **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game.
 - **Your history.** Every round is saved. Remove the ones you don't want to keep.
 - **Light or dark.** The whole app has a dark mode.
+
+<br>
+
+## Your data, your call
+
+Signed-in players can see each other's name, picture, badges and handicap. Everything else is
+up to you, in **Privacy** on your profile:
+
+- **Rounds and stats** are for the friends you've accepted, unless you open them up to everyone.
+- **Live rounds** can be hidden from friends.
+- **Player search**: choose whether others can find you by name.
+
+From the account menu you can **download all your data** as a file, or **delete your account**
+and everything in it. The [privacy policy and terms](https://golfable.nilssonjonathan.com/privacy)
+are in the app, in plain language.
+
+<div align="center">
+<img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Download my data and Delete account, in dark mode">
+<br><sub>The account menu, in dark mode.</sub>
+</div>
 
 <br>
 
