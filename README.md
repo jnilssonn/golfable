@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**624 commits** since 2026-02-02 · **327** in the last 30 days · last updated 2026-12-18
+**627 commits** since 2026-02-02 · **330** in the last 30 days · last updated 2026-12-18
 
 **Contributors**
 
-- jnilssonn — 527 commits
-- Claude (AI pair programmer) — 249 commits
+- jnilssonn — 529 commits
+- Claude (AI pair programmer) — 251 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-18 | Fix the build: the hole strip helper takes the live game, which has the current hole |
+| 2026-12-18 | Show only 9 hole markers in the scorecard header on a 9-hole round |
 | 2026-12-18 | Add round robin: three or four players all play each other in match play at once |
 | 2026-12-18 | Let one player take on the better ball of two or three with a head start |
 | 2026-12-18 | Let the host play two teams against each other as a match |
@@ -438,8 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Show which formats really fit three players and keep three as one team |
 | 2026-12-17 | Add Bingo Bango Bongo: tap who got each of the hole's three points, and points share the pot |
 | 2026-12-17 | Add Wolf: the rotating wolf picks a partner or goes alone on the scorecard, and points share the pot |
-| 2026-12-17 | Add Nassau: play for a pot with three prizes for the front nine, back nine and round |
-| 2026-12-17 | Add Skins: play for a pot with a buy-in, see what each hole is worth and settle up after the round |
 <!-- activity:end -->
 
 <br>
