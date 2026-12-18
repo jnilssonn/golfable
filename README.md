@@ -377,12 +377,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**618 commits** since 2026-02-02 · **321** in the last 30 days · last updated 2026-12-18
+**620 commits** since 2026-02-02 · **323** in the last 30 days · last updated 2026-12-18
 
 **Contributors**
 
-- jnilssonn — 521 commits
-- Claude (AI pair programmer) — 246 commits
+- jnilssonn — 523 commits
+- Claude (AI pair programmer) — 247 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -391,6 +391,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-18 | Let the host play two teams against each other as a match |
 | 2026-12-18 | Show who gets handicap strokes in a match, how it stands on the scorecard and the result on the summary |
 | 2026-12-18 | Mark Greensome and Foursome as 2 or 4 players and test the three-player setup |
 | 2026-12-18 | Show which formats really fit three players and keep three as one team |
@@ -400,7 +401,6 @@ automatically from the development repository on every release.
 | 2026-12-17 | Add Skins: play for a pot with a buy-in, see what each hole is worth and settle up after the round |
 | 2026-12-17 | Add a Simple shot tracking level: fairway, putts, chips and penalties in one quick sheet |
 | 2026-12-17 | Let players suggest a course the club search can't find |
-| 2026-12-17 | Let the group save a round without a late joiner who has too few holes |
 <!-- activity:end -->
 
 <br>
