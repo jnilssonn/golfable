@@ -377,12 +377,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**613 commits** since 2026-02-02 · **316** in the last 30 days · last updated 2026-12-17
+**616 commits** since 2026-02-02 · **319** in the last 30 days · last updated 2026-12-18
 
 **Contributors**
 
-- jnilssonn — 516 commits
-- Claude (AI pair programmer) — 243 commits
+- jnilssonn — 519 commits
+- Claude (AI pair programmer) — 245 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -391,6 +391,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-18 | Mark Greensome and Foursome as 2 or 4 players and test the three-player setup |
+| 2026-12-18 | Show which formats really fit three players and keep three as one team |
 | 2026-12-17 | Add Bingo Bango Bongo: tap who got each of the hole's three points, and points share the pot |
 | 2026-12-17 | Add Wolf: the rotating wolf picks a partner or goes alone on the scorecard, and points share the pot |
 | 2026-12-17 | Add Nassau: play for a pot with three prizes for the front nine, back nine and round |
@@ -399,8 +401,6 @@ automatically from the development repository on every release.
 | 2026-12-17 | Let players suggest a course the club search can't find |
 | 2026-12-17 | Let the group save a round without a late joiner who has too few holes |
 | 2026-12-16 | Keep the browser console free of security policy warnings from form checks |
-| 2026-12-16 | Players can see each other's profile and handicap, while rounds stay with friends unless opened up in the new Privacy settings |
-| 2026-12-16 | Add browser security headers to the web app |
 <!-- activity:end -->
 
 <br>
