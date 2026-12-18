@@ -41,7 +41,8 @@ it opens like a normal app. Nothing to download from an app store.
 ## At a glance
 
 - 📱 **A shared live scorecard** for your whole group, on every phone at once
-- ⛳ **12 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- ⛳ **13 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- ⚔️ **Match play with handicap strokes**: one on one, two against two, one against two or three with a head start, or everyone against everyone in a Round Robin
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
@@ -80,16 +81,54 @@ you get a note in the app when it's been added. You can still play straight away
 | Type | Formats |
 |---|---|
 | Everyone plays their own ball | **Stroke play** (count every stroke) · **Stableford** (points per hole, using your handicap) |
-| Head to head | **Match play** (one on one, win the most holes) · **Barracuda** (three players share points on every hole) |
+| Head to head | **Match play** (one on one, win the most holes, with handicap strokes) · **Barracuda** (three players share points on every hole) · **Round Robin** (three or four players, everyone plays everyone at once) |
 | Teams | **Scramble** (everyone plays from the best shot) · **Best ball** (own ball, best score on the hole counts) |
 | Pairs sharing one ball | **Greensome** (both drive, pick one, then take turns) · **Foursome** (take turns from the tee) |
 | Play for a pot | **Skins** · **Nassau** · **Wolf** · **Bingo Bango Bongo** (more on these below) |
 
-Team handicaps are worked out for you using the usual allowances, and you can change them.
+Team handicaps are worked out for you using the usual allowances, and you can change them. Each
+format says how many players it's for, and one that doesn't fit your group stays in the list with
+the reason, so you're never stuck halfway into a game that can't work. Three players in a scramble
+or best ball play as one team, and the pairs formats are for two or four.
 
 <div align="center">
 <img src="screenshots/suggest-course.png" width="230" alt="Suggesting a course the search can't find">
 <br><sub>A course that isn't in the list yet can be suggested from the search.</sub>
+</div>
+
+<br>
+
+## Match play, any way you like
+
+Match play is the oldest game in golf: win the hole, go one up. Golfable keeps the match for you on
+every phone, hole by hole, and handles the handicap strokes so the match is fair.
+
+- **One on one, with strokes.** The higher handicap gets the difference as strokes on the hardest
+  holes, the way a paper card marks them. A dot next to your name shows when you get a stroke on the
+  hole. On a course without a stroke index the match is played gross.
+- **Two against two.** Turn on **Match play** for a Best ball (fourball), Scramble, Greensome or
+  Foursome round, and the two teams play each other hole by hole on top of the team score.
+- **One against two or three.** The lone player takes on the better ball of the others, with a head
+  start that's suggested for you: extra strokes, or a few holes up from the first tee. The host can
+  change it.
+- **Round Robin.** Three or four players, and everyone plays everyone in singles match play at once:
+  three or six matches in one round. A win is 1 point, a half is ½, and the table is on the summary.
+
+The scorecard shows where the match stands, who gets strokes on the hole, and a dot per hole in the
+winner's colour. The summary shows the result, like "Anna won 3&2", with the match hole by hole.
+
+<div align="center">
+<img src="screenshots/match-lobby-dark.png" width="230" alt="One against two with a head start, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/match-scorecard.png" width="230" alt="Live match with handicap strokes on the scorecard">&nbsp;&nbsp;
+<img src="screenshots/match-summary-dark.png" width="230" alt="Team match result hole by hole, in dark mode">
+<br><sub>One against the better ball of two with a head start (dark mode), a net match on the scorecard, and a two-against-two result (dark mode).</sub>
+</div>
+
+<div align="center">
+<img src="screenshots/formats-head-to-head.png" width="230" alt="Round Robin under Head to head in the format picker">&nbsp;&nbsp;
+<img src="screenshots/round-robin-scorecard-dark.png" width="230" alt="Every Round Robin match on the scorecard, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/round-robin-summary.png" width="230" alt="Round Robin table after the round">
+<br><sub>Round Robin: picking it, every match on the scorecard (dark mode), and the table after the round.</sub>
 </div>
 
 <br>
