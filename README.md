@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**638 commits** since 2026-02-02 · **341** in the last 30 days · last updated 2026-12-18
+**640 commits** since 2026-02-02 · **343** in the last 30 days · last updated 2026-12-18
 
 **Contributors**
 
-- jnilssonn — 535 commits
-- Claude (AI pair programmer) — 258 commits
+- jnilssonn — 537 commits
+- Claude (AI pair programmer) — 259 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-18 | Cheer a birdie or better on the scorecard with a banner and confetti |
 | 2026-12-18 | Show the game code under the invite QR code so players can type it in instead of scanning |
 | 2026-12-18 | Let the full-round test accept the course name the API now puts on the summary |
 | 2026-12-18 | Let players send feedback, rate the app after a round, and give admins a feedback inbox |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Fix the build: the hole strip helper takes the live game, which has the current hole |
 | 2026-12-18 | Show only 9 hole markers in the scorecard header on a 9-hole round |
 | 2026-12-18 | Add round robin: three or four players all play each other in match play at once |
-| 2026-12-18 | Let one player take on the better ball of two or three with a head start |
 <!-- activity:end -->
 
 <br>
