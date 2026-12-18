@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**627 commits** since 2026-02-02 · **330** in the last 30 days · last updated 2026-12-18
+**631 commits** since 2026-02-02 · **334** in the last 30 days · last updated 2026-12-18
 
 **Contributors**
 
-- jnilssonn — 529 commits
-- Claude (AI pair programmer) — 251 commits
+- jnilssonn — 530 commits
+- Claude (AI pair programmer) — 254 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-18 | Keep the share picture's highlight tiles in full rows |
+| 2026-12-18 | Fill the round share picture with the course, the round and only the good stats |
+| 2026-12-18 | Draft a fuller round share picture with only good stats (proposal, three layouts) |
 | 2026-12-18 | Fix the build: the hole strip helper takes the live game, which has the current hole |
 | 2026-12-18 | Show only 9 hole markers in the scorecard header on a 9-hole round |
 | 2026-12-18 | Add round robin: three or four players all play each other in match play at once |
@@ -437,9 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Let the host play two teams against each other as a match |
 | 2026-12-18 | Show who gets handicap strokes in a match, how it stands on the scorecard and the result on the summary |
 | 2026-12-18 | Mark Greensome and Foursome as 2 or 4 players and test the three-player setup |
-| 2026-12-18 | Show which formats really fit three players and keep three as one team |
-| 2026-12-17 | Add Bingo Bango Bongo: tap who got each of the hole's three points, and points share the pot |
-| 2026-12-17 | Add Wolf: the rotating wolf picks a partner or goes alone on the scorecard, and points share the pot |
 <!-- activity:end -->
 
 <br>
