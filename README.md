@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**646 commits** since 2026-02-02 · **349** in the last 30 days · last updated 2026-12-19
+**648 commits** since 2026-02-02 · **351** in the last 30 days · last updated 2026-12-19
 
 **Contributors**
 
-- jnilssonn — 541 commits
-- Claude (AI pair programmer) — 262 commits
+- jnilssonn — 543 commits
+- Claude (AI pair programmer) — 263 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-19 | Open the number keypad for game codes, with a switch for old letter codes |
 | 2026-12-19 | Let players read the feedback form before the keyboard opens |
 | 2026-12-19 | Keep the follow-live popup inside its box on narrow phones |
 | 2026-12-18 | Show the practice badge unlock card as soon as a drill is saved |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Let players send feedback, rate the app after a round, and give admins a feedback inbox |
 | 2026-12-18 | Keep the share picture's highlight tiles in full rows |
 | 2026-12-18 | Fill the round share picture with the course, the round and only the good stats |
-| 2026-12-18 | Draft a fuller round share picture with only good stats (proposal, three layouts) |
 <!-- activity:end -->
 
 <br>
