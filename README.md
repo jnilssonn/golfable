@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**642 commits** since 2026-02-02 · **345** in the last 30 days · last updated 2026-12-18
+**644 commits** since 2026-02-02 · **347** in the last 30 days · last updated 2026-12-19
 
 **Contributors**
 
-- jnilssonn — 539 commits
-- Claude (AI pair programmer) — 260 commits
+- jnilssonn — 540 commits
+- Claude (AI pair programmer) — 261 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-19 | Let players read the feedback form before the keyboard opens |
 | 2026-12-18 | Show the practice badge unlock card as soon as a drill is saved |
 | 2026-12-18 | Cheer a birdie or better on the scorecard with a banner and confetti |
 | 2026-12-18 | Show the game code under the invite QR code so players can type it in instead of scanning |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Fill the round share picture with the course, the round and only the good stats |
 | 2026-12-18 | Draft a fuller round share picture with only good stats (proposal, three layouts) |
 | 2026-12-18 | Fix the build: the hole strip helper takes the live game, which has the current hole |
-| 2026-12-18 | Show only 9 hole markers in the scorecard header on a 9-hole round |
 <!-- activity:end -->
 
 <br>
