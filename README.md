@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**650 commits** since 2026-02-02 · **353** in the last 30 days · last updated 2026-12-19
+**655 commits** since 2026-02-02 · **358** in the last 30 days · last updated 2026-12-19
 
 **Contributors**
 
-- jnilssonn — 545 commits
-- Claude (AI pair programmer) — 264 commits
+- jnilssonn — 549 commits
+- Claude (AI pair programmer) — 267 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,16 +430,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-19 | Show recent friends as a row of faces you can swipe, with Show all for everyone A-Z |
+| 2026-12-19 | Try recent friends first in the invite box, as chips or a sideways row of pictures |
 | 2026-12-19 | Move players freely between two teams in the lobby instead of picking players per team |
 | 2026-12-19 | Open the number keypad for game codes, with a switch for old letter codes |
+| 2026-12-19 | Keep the invite friends box short: picked friends first, short names and Show all |
 | 2026-12-19 | Let players read the feedback form before the keyboard opens |
 | 2026-12-19 | Keep the follow-live popup inside its box on narrow phones |
 | 2026-12-18 | Show the practice badge unlock card as soon as a drill is saved |
 | 2026-12-18 | Cheer a birdie or better on the scorecard with a banner and confetti |
 | 2026-12-18 | Show the game code under the invite QR code so players can type it in instead of scanning |
-| 2026-12-18 | Let the full-round test accept the course name the API now puts on the summary |
-| 2026-12-18 | Let players send feedback, rate the app after a round, and give admins a feedback inbox |
-| 2026-12-18 | Keep the share picture's highlight tiles in full rows |
 <!-- activity:end -->
 
 <br>
