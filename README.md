@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**648 commits** since 2026-02-02 · **351** in the last 30 days · last updated 2026-12-19
+**650 commits** since 2026-02-02 · **353** in the last 30 days · last updated 2026-12-19
 
 **Contributors**
 
-- jnilssonn — 543 commits
-- Claude (AI pair programmer) — 263 commits
+- jnilssonn — 545 commits
+- Claude (AI pair programmer) — 264 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-19 | Move players freely between two teams in the lobby instead of picking players per team |
 | 2026-12-19 | Open the number keypad for game codes, with a switch for old letter codes |
 | 2026-12-19 | Let players read the feedback form before the keyboard opens |
 | 2026-12-19 | Keep the follow-live popup inside its box on narrow phones |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-18 | Let the full-round test accept the course name the API now puts on the summary |
 | 2026-12-18 | Let players send feedback, rate the app after a round, and give admins a feedback inbox |
 | 2026-12-18 | Keep the share picture's highlight tiles in full rows |
-| 2026-12-18 | Fill the round share picture with the course, the round and only the good stats |
 <!-- activity:end -->
 
 <br>
