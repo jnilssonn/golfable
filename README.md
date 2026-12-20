@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**665 commits** since 2026-02-02 · **368** in the last 30 days · last updated 2026-12-20
+**667 commits** since 2026-02-02 · **370** in the last 30 days · last updated 2026-12-20
 
 **Contributors**
 
-- jnilssonn — 559 commits
-- Claude (AI pair programmer) — 273 commits
+- jnilssonn — 561 commits
+- Claude (AI pair programmer) — 274 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-20 | Show the level tag on players' pictures in event screens |
 | 2026-12-20 | Show the level as a small tag on players' pictures and fill the XP bar on the level-up card |
 | 2026-12-20 | Open New game and the lobby without waiting on a loading screen |
 | 2026-12-20 | Remove friends from their profile instead of from the Friends list |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-19 | Show recent friends as a row of faces you can swipe, with Show all for everyone A-Z |
 | 2026-12-19 | Try recent friends first in the invite box, as chips or a sideways row of pictures |
 | 2026-12-19 | Move players freely between two teams in the lobby instead of picking players per team |
-| 2026-12-19 | Open the number keypad for game codes, with a switch for old letter codes |
 <!-- activity:end -->
 
 <br>
