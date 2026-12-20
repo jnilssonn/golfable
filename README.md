@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**655 commits** since 2026-02-02 · **358** in the last 30 days · last updated 2026-12-19
+**657 commits** since 2026-02-02 · **360** in the last 30 days · last updated 2026-12-20
 
 **Contributors**
 
-- jnilssonn — 549 commits
-- Claude (AI pair programmer) — 267 commits
+- jnilssonn — 551 commits
+- Claude (AI pair programmer) — 268 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-20 | Remove friends from their profile instead of from the Friends list |
 | 2026-12-19 | Show recent friends as a row of faces you can swipe, with Show all for everyone A-Z |
 | 2026-12-19 | Try recent friends first in the invite box, as chips or a sideways row of pictures |
 | 2026-12-19 | Move players freely between two teams in the lobby instead of picking players per team |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-19 | Keep the follow-live popup inside its box on narrow phones |
 | 2026-12-18 | Show the practice badge unlock card as soon as a drill is saved |
 | 2026-12-18 | Cheer a birdie or better on the scorecard with a banner and confetti |
-| 2026-12-18 | Show the game code under the invite QR code so players can type it in instead of scanning |
 <!-- activity:end -->
 
 <br>
