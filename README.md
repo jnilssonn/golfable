@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**659 commits** since 2026-02-02 · **362** in the last 30 days · last updated 2026-12-20
+**665 commits** since 2026-02-02 · **368** in the last 30 days · last updated 2026-12-20
 
 **Contributors**
 
-- jnilssonn — 553 commits
-- Claude (AI pair programmer) — 269 commits
+- jnilssonn — 559 commits
+- Claude (AI pair programmer) — 273 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,16 +430,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-20 | Show the level as a small tag on players' pictures and fill the XP bar on the level-up card |
 | 2026-12-20 | Open New game and the lobby without waiting on a loading screen |
 | 2026-12-20 | Remove friends from their profile instead of from the Friends list |
+| 2026-12-19 | Move the round's XP under the scorecard as one small line you can open |
+| 2026-12-19 | Keep the level line readable on small phones and show it on home for signed-in players |
+| 2026-12-19 | Show a profile level from 1 to 100 on the profile, the round summary and home |
 | 2026-12-19 | Show recent friends as a row of faces you can swipe, with Show all for everyone A-Z |
 | 2026-12-19 | Try recent friends first in the invite box, as chips or a sideways row of pictures |
 | 2026-12-19 | Move players freely between two teams in the lobby instead of picking players per team |
 | 2026-12-19 | Open the number keypad for game codes, with a switch for old letter codes |
-| 2026-12-19 | Keep the invite friends box short: picked friends first, short names and Show all |
-| 2026-12-19 | Let players read the feedback form before the keyboard opens |
-| 2026-12-19 | Keep the follow-live popup inside its box on narrow phones |
-| 2026-12-18 | Show the practice badge unlock card as soon as a drill is saved |
 <!-- activity:end -->
 
 <br>
