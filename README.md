@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**679 commits** since 2026-02-02 · **382** in the last 30 days · last updated 2026-12-21
+**683 commits** since 2026-02-02 · **386** in the last 30 days · last updated 2026-12-21
 
 **Contributors**
 
-- jnilssonn — 573 commits
-- Claude (AI pair programmer) — 280 commits
+- jnilssonn — 574 commits
+- Claude (AI pair programmer) — 283 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-21 | Keep the choose button full height in a game's explanation |
+| 2026-12-21 | Say how many players a game needs in its explanation |
+| 2026-12-21 | Explain how to play each game format from an i button on its card |
 | 2026-12-21 | Ask Bingo Bango Bongo points and the wolf's pick in a popup after the scores, and allow a 0 kr pot |
 | 2026-12-21 | Let signed-in players lower their HCP for a round, and lock it in tournament events |
 | 2026-12-21 | Show the spinning ring instead of plain Loading text while pages load |
@@ -437,9 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-21 | Pick your tee in the lobby and see your strokes from it |
 | 2026-12-21 | Show the level tag in the trophies popup and fill the XP bar on the round summary |
 | 2026-12-20 | Show the level tag on players' pictures in event screens |
-| 2026-12-20 | Show the level as a small tag on players' pictures and fill the XP bar on the level-up card |
-| 2026-12-20 | Open New game and the lobby without waiting on a loading screen |
-| 2026-12-20 | Remove friends from their profile instead of from the Friends list |
 <!-- activity:end -->
 
 <br>
