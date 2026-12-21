@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**677 commits** since 2026-02-02 · **380** in the last 30 days · last updated 2026-12-21
+**679 commits** since 2026-02-02 · **382** in the last 30 days · last updated 2026-12-21
 
 **Contributors**
 
-- jnilssonn — 571 commits
-- Claude (AI pair programmer) — 279 commits
+- jnilssonn — 573 commits
+- Claude (AI pair programmer) — 280 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-21 | Ask Bingo Bango Bongo points and the wolf's pick in a popup after the scores, and allow a 0 kr pot |
 | 2026-12-21 | Let signed-in players lower their HCP for a round, and lock it in tournament events |
 | 2026-12-21 | Show the spinning ring instead of plain Loading text while pages load |
 | 2026-12-21 | Show the HCP played from your tee in the lobby, with the tee under your name |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-20 | Show the level as a small tag on players' pictures and fill the XP bar on the level-up card |
 | 2026-12-20 | Open New game and the lobby without waiting on a loading screen |
 | 2026-12-20 | Remove friends from their profile instead of from the Friends list |
-| 2026-12-19 | Move the round's XP under the scorecard as one small line you can open |
 <!-- activity:end -->
 
 <br>
