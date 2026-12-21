@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**669 commits** since 2026-02-02 · **372** in the last 30 days · last updated 2026-12-21
+**671 commits** since 2026-02-02 · **374** in the last 30 days · last updated 2026-12-21
 
 **Contributors**
 
-- jnilssonn — 563 commits
-- Claude (AI pair programmer) — 275 commits
+- jnilssonn — 565 commits
+- Claude (AI pair programmer) — 276 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,6 +430,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-21 | Pick your tee in the lobby and see your strokes from it |
 | 2026-12-21 | Show the level tag in the trophies popup and fill the XP bar on the round summary |
 | 2026-12-20 | Show the level tag on players' pictures in event screens |
 | 2026-12-20 | Show the level as a small tag on players' pictures and fill the XP bar on the level-up card |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-19 | Keep the level line readable on small phones and show it on home for signed-in players |
 | 2026-12-19 | Show a profile level from 1 to 100 on the profile, the round summary and home |
 | 2026-12-19 | Show recent friends as a row of faces you can swipe, with Show all for everyone A-Z |
-| 2026-12-19 | Try recent friends first in the invite box, as chips or a sideways row of pictures |
 <!-- activity:end -->
 
 <br>
