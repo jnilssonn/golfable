@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**675 commits** since 2026-02-02 · **378** in the last 30 days · last updated 2026-12-21
+**677 commits** since 2026-02-02 · **380** in the last 30 days · last updated 2026-12-21
 
 **Contributors**
 
-- jnilssonn — 569 commits
-- Claude (AI pair programmer) — 278 commits
+- jnilssonn — 571 commits
+- Claude (AI pair programmer) — 279 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -431,6 +431,7 @@ automatically from the development repository on every release.
 | Date | Change |
 |---|---|
 | 2026-12-21 | Let signed-in players lower their HCP for a round, and lock it in tournament events |
+| 2026-12-21 | Show the spinning ring instead of plain Loading text while pages load |
 | 2026-12-21 | Show the HCP played from your tee in the lobby, with the tee under your name |
 | 2026-12-21 | Pick your tee in the lobby and see your strokes from it |
 | 2026-12-21 | Show the level tag in the trophies popup and fill the XP bar on the round summary |
@@ -439,7 +440,6 @@ automatically from the development repository on every release.
 | 2026-12-20 | Open New game and the lobby without waiting on a loading screen |
 | 2026-12-20 | Remove friends from their profile instead of from the Friends list |
 | 2026-12-19 | Move the round's XP under the scorecard as one small line you can open |
-| 2026-12-19 | Keep the level line readable on small phones and show it on home for signed-in players |
 <!-- activity:end -->
 
 <br>
