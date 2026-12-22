@@ -439,12 +439,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**696 commits** since 2026-02-02 · **399** in the last 30 days · last updated 2026-12-22
+**699 commits** since 2026-02-02 · **402** in the last 30 days · last updated 2026-12-22
 
 **Contributors**
 
-- jnilssonn — 581 commits
-- Claude (AI pair programmer) — 292 commits
+- jnilssonn — 584 commits
+- Claude (AI pair programmer) — 294 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -453,6 +453,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-22 | Start the pot buy-in at 0, so money is something players choose to add |
+| 2026-12-22 | Say "Play for a pot or points" so nobody thinks a round must be about money |
 | 2026-12-22 | Add two chip-only practice drills: chip to 6 ft and a chipping ladder |
 | 2026-12-22 | Let the profile swipe test past the handicap question and open the whole rounds list |
 | 2026-12-22 | Keep the rounds list on screen while swiping away from far down it on Android |
@@ -461,8 +463,6 @@ automatically from the development repository on every release.
 | 2026-12-21 | Check the pot leader by its spoken name in the BBB tests, since it is now a picture |
 | 2026-12-21 | Say in the Wolf guide that the pick can be set before or after the hole |
 | 2026-12-21 | Mark the wolf on their own row, and let the group set the pick before or after the hole |
-| 2026-12-21 | Keep the choose button full height in a game's explanation |
-| 2026-12-21 | Say how many players a game needs in its explanation |
 <!-- activity:end -->
 
 <br>
