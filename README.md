@@ -416,12 +416,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**688 commits** since 2026-02-02 · **391** in the last 30 days · last updated 2026-12-21
+**694 commits** since 2026-02-02 · **397** in the last 30 days · last updated 2026-12-22
 
 **Contributors**
 
-- jnilssonn — 575 commits
-- Claude (AI pair programmer) — 287 commits
+- jnilssonn — 579 commits
+- Claude (AI pair programmer) — 291 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -430,16 +430,16 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-22 | Let the profile swipe test past the handicap question and open the whole rounds list |
+| 2026-12-22 | Keep the rounds list on screen while swiping away from far down it on Android |
+| 2026-12-22 | Show what a distance plays like in the wind, with gusts on the hole map |
+| 2026-12-22 | Make a swipe between the profile tabs always land on a whole tab, also back from the rounds list |
 | 2026-12-21 | Check the pot leader by its spoken name in the BBB tests, since it is now a picture |
 | 2026-12-21 | Say in the Wolf guide that the pick can be set before or after the hole |
 | 2026-12-21 | Mark the wolf on their own row, and let the group set the pick before or after the hole |
 | 2026-12-21 | Keep the choose button full height in a game's explanation |
 | 2026-12-21 | Say how many players a game needs in its explanation |
 | 2026-12-21 | Explain how to play each game format from an i button on its card |
-| 2026-12-21 | Ask Bingo Bango Bongo points and the wolf's pick in a popup after the scores, and allow a 0 kr pot |
-| 2026-12-21 | Let signed-in players lower their HCP for a round, and lock it in tournament events |
-| 2026-12-21 | Show the spinning ring instead of plain Loading text while pages load |
-| 2026-12-21 | Show the HCP played from your tee in the lobby, with the tee under your name |
 <!-- activity:end -->
 
 <br>
