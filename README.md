@@ -46,6 +46,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
+- 💨 **"Plays like" distances** that count in the wind and the temperature
 - 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
@@ -199,6 +200,28 @@ courses are added all the time.
 <img src="screenshots/hole-map.png" width="230" alt="Hole map with distances and a club tip">&nbsp;&nbsp;
 <img src="screenshots/share-position.png" width="230" alt="Asking before sharing the group position">
 <br><sub>Left: the hole map with front, middle and back distances and a club tip. Right: players are asked before their group shows on the live map.</sub>
+</div>
+
+<br>
+
+### What does it play like today?
+
+143 metres into the wind on a cool morning isn't really 143 metres. Turn on **Plays like** on the
+hole map, and Golfable counts in the forecast for the course you're on:
+
+- **On the scorecard**, a small chip above the GPS distances shows what the shot plays like, with an arrow for the wind. The measured distance stays right where it was.
+- **Tap the chip to see why**: how much the wind adds or takes away, what the temperature does, and how far a side wind moves the ball.
+- **On the hole map**, streaks drift across the hole the way the wind blows. The harder it blows, the more there are and the faster they go.
+- **The club tip follows along**, so the 7-iron becomes a 6-iron when the wind is against you.
+
+It's off until you switch it on. In tournament rounds it stays off for everyone, because the rules
+of golf don't allow adjusted distances there.
+
+<div align="center">
+<img src="screenshots/scorecard-plays.png" width="230" alt="Scorecard where 143 metres plays like 157, with a 6-iron as the club tip">&nbsp;&nbsp;
+<img src="screenshots/plays-why-dark.png" width="230" alt="Why 143 metres plays like 157: headwind and cool air, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/hole-map-wind.png" width="230" alt="Hole map with wind streaks and the Plays like switch">
+<br><sub>The chip on the scorecard, the reasons behind it (dark mode), and the wind on the hole map.</sub>
 </div>
 <br>
 
@@ -459,8 +482,8 @@ Golfable is used by real groups every week, and most of what's in it started as 
 
 A React + TypeScript web app talking to a .NET API over REST and SignalR (that's what keeps
 every phone's scorecard in sync). Sign-in is handled by Firebase, course maps come from
-[OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors), and the
-AI Coach runs on Anthropic's Claude. Hosted at [golfable.nilssonjonathan.com](https://golfable.nilssonjonathan.com).
+[OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors), the
+weather comes from [MET Norway](https://www.met.no/en) (CC BY 4.0), and the AI Coach runs on Anthropic's Claude. Hosted at [golfable.nilssonjonathan.com](https://golfable.nilssonjonathan.com).
 
 <br>
 
