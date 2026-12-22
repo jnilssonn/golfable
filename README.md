@@ -439,12 +439,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**694 commits** since 2026-02-02 · **397** in the last 30 days · last updated 2026-12-22
+**696 commits** since 2026-02-02 · **399** in the last 30 days · last updated 2026-12-22
 
 **Contributors**
 
-- jnilssonn — 579 commits
-- Claude (AI pair programmer) — 291 commits
+- jnilssonn — 581 commits
+- Claude (AI pair programmer) — 292 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -453,6 +453,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-22 | Add two chip-only practice drills: chip to 6 ft and a chipping ladder |
 | 2026-12-22 | Let the profile swipe test past the handicap question and open the whole rounds list |
 | 2026-12-22 | Keep the rounds list on screen while swiping away from far down it on Android |
 | 2026-12-22 | Show what a distance plays like in the wind, with gusts on the hole map |
@@ -462,7 +463,6 @@ automatically from the development repository on every release.
 | 2026-12-21 | Mark the wolf on their own row, and let the group set the pick before or after the hole |
 | 2026-12-21 | Keep the choose button full height in a game's explanation |
 | 2026-12-21 | Say how many players a game needs in its explanation |
-| 2026-12-21 | Explain how to play each game format from an i button on its card |
 <!-- activity:end -->
 
 <br>
