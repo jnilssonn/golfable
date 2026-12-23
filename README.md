@@ -439,12 +439,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**701 commits** since 2026-02-02 · **404** in the last 30 days · last updated 2026-12-22
+**703 commits** since 2026-02-02 · **406** in the last 30 days · last updated 2026-12-23
 
 **Contributors**
 
-- jnilssonn — 586 commits
-- Claude (AI pair programmer) — 295 commits
+- jnilssonn — 588 commits
+- Claude (AI pair programmer) — 296 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -453,6 +453,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-23 | Show corrected scores straight away, fit the level-up card on the phone, and fix TV number entry and the live map's hole numbers |
 | 2026-12-22 | Show the practice drill hints as information with a light bulb, not as a button |
 | 2026-12-22 | Start the pot buy-in at 0, so money is something players choose to add |
 | 2026-12-22 | Say "Play for a pot or points" so nobody thinks a round must be about money |
@@ -462,7 +463,6 @@ automatically from the development repository on every release.
 | 2026-12-22 | Show what a distance plays like in the wind, with gusts on the hole map |
 | 2026-12-22 | Make a swipe between the profile tabs always land on a whole tab, also back from the rounds list |
 | 2026-12-21 | Check the pot leader by its spoken name in the BBB tests, since it is now a picture |
-| 2026-12-21 | Say in the Wolf guide that the pick can be set before or after the hole |
 <!-- activity:end -->
 
 <br>
