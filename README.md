@@ -287,7 +287,6 @@ strokes (three-putts, missed up-and-downs, bogeys with a short iron in hand…).
 
 - **Share a recap image** of the round to your group chat.
 - **Email the scorecard** to yourself with one tap.
-- **Register it in Min Golf quickly.** A helper lays out exactly what to type into Min Golf's manual round form, and keeps a list of rounds you haven't registered yet.
 - **New badges** you unlocked in the round show up on one card.
 
 <br>
@@ -314,7 +313,7 @@ the green, and your average putts.
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
 - **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out: get up and down from the sand ten times to become the **Sandman**, or keep beating your handicap by a mile and you may find yourself called the **Sandbagger** 🕵️.
-- **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too). You can also type in your official handicap to show beside it.
+- **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too).
 - **My Bag.** The clubs you actually carry, with carry and total distances, so tracking and the club tip only offer those.
 - **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game.
 - **Your history.** Every round is saved. Remove the ones you don't want to keep.
