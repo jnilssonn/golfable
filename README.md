@@ -439,12 +439,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**705 commits** since 2026-02-02 · **408** in the last 30 days · last updated 2026-12-23
+**707 commits** since 2026-02-02 · **410** in the last 30 days · last updated 2026-12-24
 
 **Contributors**
 
-- jnilssonn — 590 commits
-- Claude (AI pair programmer) — 297 commits
+- jnilssonn — 592 commits
+- Claude (AI pair programmer) — 298 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -453,6 +453,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-23 | Let anyone run the practice drills without signing in |
 | 2026-12-23 | Let bracket matches be played on a course with handicap strokes, and ask to save them when they are won |
 | 2026-12-23 | Show corrected scores straight away, fit the level-up card on the phone, and fix TV number entry and the live map's hole numbers |
 | 2026-12-22 | Show the practice drill hints as information with a light bulb, not as a button |
@@ -462,7 +463,6 @@ automatically from the development repository on every release.
 | 2026-12-22 | Let the profile swipe test past the handicap question and open the whole rounds list |
 | 2026-12-22 | Keep the rounds list on screen while swiping away from far down it on Android |
 | 2026-12-22 | Show what a distance plays like in the wind, with gusts on the hole map |
-| 2026-12-22 | Make a swipe between the profile tabs always land on a whole tab, also back from the rounds list |
 <!-- activity:end -->
 
 <br>
