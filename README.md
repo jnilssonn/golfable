@@ -468,12 +468,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**711 commits** since 2026-02-02 · **414** in the last 30 days · last updated 2026-12-24
+**713 commits** since 2026-02-02 · **416** in the last 30 days · last updated 2026-12-24
 
 **Contributors**
 
-- jnilssonn — 596 commits
-- Claude (AI pair programmer) — 300 commits
+- jnilssonn — 598 commits
+- Claude (AI pair programmer) — 301 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -482,6 +482,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-24 | Fill in 36 instead of 54 for players without a handicap |
 | 2026-12-24 | Take a percentage off handicaps by dragging a handle, in tournaments and regular rounds |
 | 2026-12-24 | Let players without an account start their own tournament match and see activity live |
 | 2026-12-23 | Let anyone run the practice drills without signing in |
@@ -491,7 +492,6 @@ automatically from the development repository on every release.
 | 2026-12-22 | Start the pot buy-in at 0, so money is something players choose to add |
 | 2026-12-22 | Say "Play for a pot or points" so nobody thinks a round must be about money |
 | 2026-12-22 | Add two chip-only practice drills: chip to 6 ft and a chipping ladder |
-| 2026-12-22 | Let the profile swipe test past the handicap question and open the whole rounds list |
 <!-- activity:end -->
 
 <br>
