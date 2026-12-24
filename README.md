@@ -43,6 +43,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 📱 **A shared live scorecard** for your whole group, on every phone at once
 - ⛳ **13 game formats**, from stroke play and Stableford to scramble, greensome and foursome
 - ⚔️ **Match play with handicap strokes**: one on one, two against two, one against two or three with a head start, or everyone against everyone in a Round Robin
+- ⚖️ **HCP reduction**: drag a handle to take a percentage off handicaps, for everyone, a team or one player
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
@@ -130,6 +131,34 @@ winner's colour. The summary shows the result, like "Anna won 3&2", with the mat
 <img src="screenshots/round-robin-scorecard-dark.png" width="230" alt="Every Round Robin match on the scorecard, in dark mode">&nbsp;&nbsp;
 <img src="screenshots/round-robin-summary.png" width="230" alt="Round Robin table after the round">
 <br><sub>Round Robin: picking it, every match on the scorecard (dark mode), and the table after the round.</sub>
+</div>
+
+<br>
+
+## Even out the handicaps
+
+Is someone's handicap a little too generous today? Or does your group always play off 90%? The host
+opens **HCP reduction** in the lobby and drags a handle to take anything from 5 to 50% off.
+
+- **For everyone, per team or per player.** One handle for the whole group, one for each team in the
+  team formats, or one for each player.
+- **See it while you drag.** The handicap each player will play off changes as the handle moves, with
+  their own beside it.
+- **Everyone can see it.** The lobby shows who has a reduction and how big it is, so there are no
+  surprises on the first tee.
+- **Only for this round.** Nobody's own handicap changes.
+
+It's there in every format where handicaps count, so not in Stroke play or Barracuda.
+
+**Running a tournament?** Set one reduction for all its rounds, when you create it or later under
+**Manage** (a change counts for rounds started after it). It works together with the max handicap:
+the percentage comes off first, then the max. Three examples show what players end up playing off.
+
+<div align="center">
+<img src="screenshots/hcp-reduction-players.png" width="230" alt="One handle per player: Anna 20% off, Sara 10% off, Bo none">&nbsp;&nbsp;
+<img src="screenshots/hcp-reduction-teams-dark.png" width="230" alt="One handle per team, with 15% off for Team 1, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/event-handicap.png" width="230" alt="A tournament's handicap settings: 10% off and a max handicap of 36">
+<br><sub>One handle per player, one per team (dark mode), and the handicap settings of a tournament.</sub>
 </div>
 
 <br>
@@ -420,7 +449,8 @@ type the final result (like "2 up" or 18–19 points).
 <td valign="top">
 
 - **Schedule**: plan each day's date, club and course
-- **Players and applications**: approve who's in, set a max handicap, reuse the list across rounds
+- **Players and applications**: approve who's in, reuse the list across rounds
+- **Handicap**: take a percentage off every handicap, set a max handicap, or both
 - **Groups**: drag and drop, fill them automatically, a QR code for each group
 - **Side games**: longest drive, closest to the pin, or your own; players enter their result from the scorecard
 - **Announcements**: "tee times for round 3 are up" reaches everyone in the event's feed
