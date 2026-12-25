@@ -491,12 +491,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**725 commits** since 2026-02-02 · **428** in the last 30 days · last updated 2026-12-25
+**730 commits** since 2026-02-02 · **433** in the last 30 days · last updated 2026-12-25
 
 **Contributors**
 
-- jnilssonn — 608 commits
-- Claude (AI pair programmer) — 307 commits
+- jnilssonn — 612 commits
+- Claude (AI pair programmer) — 309 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -505,7 +505,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Give each number in the handicap averages its own room on small phones |
 | 2026-12-25 | Count penalties per club on the profile, and say in words what they cost |
+| 2026-12-25 | Move the handicap card last on Stats and check its averages up to a 36 handicap |
 | 2026-12-25 | Let players change a hole's par after it was scored |
 | 2026-12-25 | Keep the handicap scale labels apart on narrow phones |
 | 2026-12-25 | See which handicap each part of your game is like, and compare a round's Big 5 with your own handicap |
@@ -513,8 +515,6 @@ automatically from the development repository on every release.
 | 2026-12-24 | Move Delete my account to the bottom of your profile, out of the account menu |
 | 2026-12-24 | Fill in 36 instead of 54 for players without a handicap |
 | 2026-12-24 | Take a percentage off handicaps by dragging a handle, in tournaments and regular rounds |
-| 2026-12-24 | Let players without an account start their own tournament match and see activity live |
-| 2026-12-23 | Let anyone run the practice drills without signing in |
 <!-- activity:end -->
 
 <br>
