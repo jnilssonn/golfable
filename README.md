@@ -48,6 +48,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
 - 💨 **"Plays like" distances** that count in the wind and the temperature
+- 🪜 **Your game by handicap**: see which handicap your putting, chipping and iron play are like
 - 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
@@ -276,12 +277,14 @@ slows down someone who just wants to keep score. It warns you if the numbers don
 ## Every round ends with a story
 
 When the last putt drops, Golfable turns the card into a summary: the full card, a score
-breakdown, par 3/4/5 averages, and **The Big 5**, five checks on the mistakes that really cost
-strokes (three-putts, missed up-and-downs, bogeys with a short iron in hand…).
+breakdown, par 3/4/5 averages, and **The Big 5**: your par 5s, double bogeys, three-putts, greens
+hit with a short iron, and up-and-downs. Each one is compared with what a golfer with **your own
+handicap** normally does, so a 25 handicapper isn't measured against a scratch player. Match or
+beat it and you get a tick.
 
 <div align="center">
 <img src="screenshots/round-summary.png" width="230" alt="Round summary">&nbsp;&nbsp;
-<img src="screenshots/summary-the-big-5.png" width="230" alt="The Big 5">&nbsp;&nbsp;
+<img src="screenshots/summary-the-big-5.png" width="230" alt="The Big 5 compared with a 10 handicap: matched or beaten in 4 of 5">&nbsp;&nbsp;
 <img src="screenshots/summary-vibes.png" width="230" alt="Vibes and score breakdown">
 </div>
 
@@ -310,6 +313,26 @@ the green, and your average putts.
 <img src="screenshots/friends.png" width="230" alt="Friends">
 <br><sub>The middle picture is the profile in dark mode.</sub>
 </div>
+
+### Which handicap is your game like?
+
+Maybe you chip like a 4 handicap and putt like a 19. **Your game by handicap**, on the Stats tab,
+puts each part of your game on a scale from Beginner to Tour pro, with a line at your own handicap:
+
+- **Seven parts of the game**: up-and-downs, greens hit, short irons and wedges, par 5s, double bogeys, putts and three-putts.
+- **Your best part comes first**, so you see at once what's carrying your score and what's holding it back.
+- **Colours tell the story.** A green dot is clearly better than your handicap, a red one clearly worse.
+- **Tap a row for the numbers**: what golfers at each handicap normally do, next to what you do.
+
+It fills in as you track your rounds, and about five is enough to get going.
+
+<div align="center">
+<img src="screenshots/handicap-ladder.png" width="230" alt="Your game by handicap: chipping like a 4 handicap, putting like a 19">&nbsp;&nbsp;
+<img src="screenshots/handicap-ladder-open-dark.png" width="230" alt="The averages behind the up-and-downs rating, in dark mode">
+<br><sub>Each part of the game on the scale, and the numbers behind one of them (dark mode).</sub>
+</div>
+
+### More on your profile
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
 - **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out: get up and down from the sand ten times to become the **Sandman**, or keep beating your handicap by a mile and you may find yourself called the **Sandbagger** 🕵️.
