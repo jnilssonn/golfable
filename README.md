@@ -491,12 +491,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**736 commits** since 2026-02-02 · **439** in the last 30 days · last updated 2026-12-25
+**743 commits** since 2026-02-02 · **446** in the last 30 days · last updated 2026-12-25
 
 **Contributors**
 
-- jnilssonn — 618 commits
-- Claude (AI pair programmer) — 312 commits
+- jnilssonn — 623 commits
+- Claude (AI pair programmer) — 314 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -509,12 +509,12 @@ automatically from the development repository on every release.
 | 2026-12-25 | Show the home course under the profile picture instead of in the bag card |
 | 2026-12-25 | Show clearly which round is selected in Score over time, and drop the Shot stats heading |
 | 2026-12-25 | Give each number in the handicap averages its own room on small phones |
+| 2026-12-25 | Name the putting rings Short, Medium and Long like in shot tracking |
+| 2026-12-25 | Show putts per round as putts per hole times 18 |
 | 2026-12-25 | Count penalties per club on the profile, and say in words what they cost |
 | 2026-12-25 | Move the handicap card last on Stats and check its averages up to a 36 handicap |
 | 2026-12-25 | Let players change a hole's par after it was scored |
 | 2026-12-25 | Keep the handicap scale labels apart on narrow phones |
-| 2026-12-25 | See which handicap each part of your game is like, and compare a round's Big 5 with your own handicap |
-| 2026-12-25 | Leave picked-up holes out of putting stats and let 0 putts go back to not recorded |
 <!-- activity:end -->
 
 <br>
