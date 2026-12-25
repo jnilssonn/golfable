@@ -491,12 +491,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**721 commits** since 2026-02-02 · **424** in the last 30 days · last updated 2026-12-25
+**723 commits** since 2026-02-02 · **426** in the last 30 days · last updated 2026-12-25
 
 **Contributors**
 
-- jnilssonn — 604 commits
-- Claude (AI pair programmer) — 305 commits
+- jnilssonn — 606 commits
+- Claude (AI pair programmer) — 306 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -505,6 +505,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-25 | Let players change a hole's par after it was scored |
 | 2026-12-25 | Keep the handicap scale labels apart on narrow phones |
 | 2026-12-25 | See which handicap each part of your game is like, and compare a round's Big 5 with your own handicap |
 | 2026-12-25 | Leave picked-up holes out of putting stats and let 0 putts go back to not recorded |
@@ -514,7 +515,6 @@ automatically from the development repository on every release.
 | 2026-12-24 | Let players without an account start their own tournament match and see activity live |
 | 2026-12-23 | Let anyone run the practice drills without signing in |
 | 2026-12-23 | Let bracket matches be played on a course with handicap strokes, and ask to save them when they are won |
-| 2026-12-23 | Show corrected scores straight away, fit the level-up card on the phone, and fix TV number entry and the live map's hole numbers |
 <!-- activity:end -->
 
 <br>
