@@ -43,7 +43,8 @@ it opens like a normal app. Nothing to download from an app store.
 - 📱 **A shared live scorecard** for your whole group, on every phone at once
 - ⛳ **13 game formats**, from stroke play and Stableford to scramble, greensome and foursome
 - ⚔️ **Match play with handicap strokes**: one on one, two against two, one against two or three with a head start, or everyone against everyone in a Round Robin
-- ⚖️ **HCP reduction**: drag a handle to take a percentage off handicaps, for everyone, a team or one player
+- 🔵 **Handicap strokes marked for you**: a blue dot on every hole where a player gets one
+- ⚖️ **Handicap your way**: play with it, take a percentage off, or turn it off and play level
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🇸🇪 **Every golf club in Sweden** ready in the course list
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
@@ -107,7 +108,7 @@ Match play is the oldest game in golf: win the hole, go one up. Golfable keeps t
 every phone, hole by hole, and handles the handicap strokes so the match is fair.
 
 - **One on one, with strokes.** The higher handicap gets the difference as strokes on the hardest
-  holes, the way a paper card marks them. A dot next to your name shows when you get a stroke on the
+  holes, the way a paper card marks them. A blue dot in the score box shows who gets a stroke on the
   hole. On a course without a stroke index the match is played gross.
 - **Two against two.** Turn on **Match play** for a Best ball (fourball), Scramble, Greensome or
   Foursome round, and the two teams play each other hole by hole on top of the team score.
@@ -136,10 +137,47 @@ winner's colour. The summary shows the result, like "Anna won 3&2", with the mat
 
 <br>
 
-## Even out the handicaps
+## See where you get your strokes
+
+No more counting stroke indexes on the tee. **A blue dot in the score box** shows who gets a handicap
+stroke on the hole, and two dots mean two strokes. It works in every game format on a course with a
+stroke index on every hole, and follows the format's own rules: in match play only the difference is
+marked, and in a scramble the dots are the team's.
+
+Open **Go to hole** and your own dots are on the hole numbers, so you can see which holes to save
+yourself for.
+
+<div align="center">
+<img src="screenshots/stroke-dots.png" width="230" alt="Scorecard on the fourth hardest hole: Bo gets two strokes, the others one each">&nbsp;&nbsp;
+<img src="screenshots/stroke-dots-holes-dark.png" width="230" alt="Go to hole with a blue dot under every hole where you get a stroke, in dark mode">
+<br><sub>Everyone's strokes on the hole, and your own holes in Go to hole (dark mode).</sub>
+</div>
+
+<br>
+
+## Handicap your way
+
+### Play level, without handicap
+
+Are you all about as good as each other? Then two or three strokes shouldn't decide it. The host turns
+off **Play with handicap** in the lobby, and everyone plays level: no extra strokes, no team handicap.
+In Stableford a par is 2 points for everyone.
+
+- **In every format where handicaps count**, from Stableford and match play to Best ball, Scramble and Skins.
+- **Everyone sees it** in the lobby, and it locks once the first score is in.
+- **For a whole tournament too.** One switch when you create it, or later under **Manage**.
+- **Only for this round or tournament.** Nobody's own handicap changes.
+
+<div align="center">
+<img src="screenshots/no-handicap-lobby-dark.png" width="230" alt="The lobby with Play with handicap turned off, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/no-handicap-scorecard.png" width="230" alt="A Stableford round played level, with points and strokes only">
+<br><sub>Handicap turned off in the lobby (dark mode), and a Stableford round played level.</sub>
+</div>
+
+### Even out the handicaps
 
 Is someone's handicap a little too generous today? Or does your group always play off 90%? The host
-opens **HCP reduction** in the lobby and drags a handle to take anything from 5 to 50% off.
+opens **HCP reduction**, under the same switch, and drags a handle to take anything from 5 to 50% off.
 
 - **For everyone, per team or per player.** One handle for the whole group, one for each team in the
   team formats, or one for each player.
@@ -149,8 +187,6 @@ opens **HCP reduction** in the lobby and drags a handle to take anything from 5 
   surprises on the first tee.
 - **Only for this round.** Nobody's own handicap changes.
 
-It's there in every format where handicaps count, so not in Stroke play or Barracuda.
-
 **Running a tournament?** Set one reduction for all its rounds, when you create it or later under
 **Manage** (a change counts for rounds started after it). It works together with the max handicap:
 the percentage comes off first, then the max. Three examples show what players end up playing off.
@@ -158,8 +194,8 @@ the percentage comes off first, then the max. Three examples show what players e
 <div align="center">
 <img src="screenshots/hcp-reduction-players.png" width="230" alt="One handle per player: Anna 20% off, Sara 10% off, Bo none">&nbsp;&nbsp;
 <img src="screenshots/hcp-reduction-teams-dark.png" width="230" alt="One handle per team, with 15% off for Team 1, in dark mode">&nbsp;&nbsp;
-<img src="screenshots/event-handicap.png" width="230" alt="A tournament's handicap settings: 10% off and a max handicap of 36">
-<br><sub>One handle per player, one per team (dark mode), and the handicap settings of a tournament.</sub>
+<img src="screenshots/event-handicap.png" width="230" alt="A tournament's handicap settings: played with handicap, 10% off and a max of 36">
+<br><sub>One handle per player, one per team (dark mode), and a tournament's handicap settings with the on and off switch.</sub>
 </div>
 
 <br>
@@ -168,7 +204,7 @@ the percentage comes off first, then the max. Three examples show what players e
 
 Fancy a little something on the round? Pick one of the **Play for a pot** formats, choose what
 everyone puts in (20, 50, 100 kr or your own amount), and the format decides how the pot is
-shared out. The scorecard shows how the pot stands as you play, and when the round is saved you
+shared out. When the round is saved you
 get a **settle-up list** with the fewest payments that square everyone. Tick them off as
 **Paid**.
 
@@ -178,6 +214,16 @@ get a **settle-up list** with the fewest payments that square everyone. Tick the
 | **Nassau** | Three prizes: the front nine, the back nine and the whole round. A tied nine moves its prize to the round. |
 | **Wolf** | Four players. The wolf picks a partner after the tee shots, or goes alone for more points. Points share the pot. |
 | **Bingo Bango Bongo** | Three points a hole: first on the green, closest to the pin, first in the hole. Points share the pot. |
+
+**Who's winning?** Tap the line at the top of the scorecard. Every player has their picture, or their
+colour from the scorecard, and a bar that shows how close they are to the leader. In Wolf, **History**
+lists every hole so far: who was the wolf, who they picked and how it went.
+
+<div align="center">
+<img src="screenshots/wolf-standings.png" width="230" alt="Wolf standings after 9 holes, with a bar for each player">&nbsp;&nbsp;
+<img src="screenshots/wolf-history-dark.png" width="230" alt="Wolf history hole by hole, in dark mode">
+<br><sub>The standings halfway through a Wolf round, and the Wolf history (dark mode).</sub>
+</div>
 
 Golfable only keeps count. It never holds or moves money, and the amounts are only shown to the
 players in the round, never on a follow link or the TV.
@@ -472,7 +518,7 @@ type the final result (like "2 up" or 18–19 points).
 
 - **Schedule**: plan each day's date, club and course
 - **Players and applications**: approve who's in, reuse the list across rounds
-- **Handicap**: take a percentage off every handicap, set a max handicap, or both
+- **Handicap**: play with it or without it, take a percentage off everyone's, or set a max
 - **Groups**: drag and drop, fill them automatically, a QR code for each group
 - **Side games**: longest drive, closest to the pin, or your own; players enter their result from the scorecard
 - **Announcements**: "tee times for round 3 are up" reaches everyone in the event's feed
