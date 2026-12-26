@@ -491,12 +491,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**747 commits** since 2026-02-02 · **450** in the last 30 days · last updated 2026-12-26
+**749 commits** since 2026-02-02 · **452** in the last 30 days · last updated 2026-12-26
 
 **Contributors**
 
-- jnilssonn — 627 commits
-- Claude (AI pair programmer) — 316 commits
+- jnilssonn — 629 commits
+- Claude (AI pair programmer) — 317 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -505,6 +505,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-26 | Show each player's picture or color and a standings bar in the game mode sheets, with Wolf's history in its own popup |
 | 2026-12-26 | Show blue dots where players get a handicap stroke, on the scorecard and in Go to hole |
 | 2026-12-26 | Show the profile's Scoring card on the Stats tab only |
 | 2026-12-25 | Tap your score to change it, and open your shot tracking from a bar above the number pad |
@@ -514,7 +515,6 @@ automatically from the development repository on every release.
 | 2026-12-25 | Name the putting rings Short, Medium and Long like in shot tracking |
 | 2026-12-25 | Show putts per round as putts per hole times 18 |
 | 2026-12-25 | Count penalties per club on the profile, and say in words what they cost |
-| 2026-12-25 | Move the handicap card last on Stats and check its averages up to a 36 handicap |
 <!-- activity:end -->
 
 <br>
