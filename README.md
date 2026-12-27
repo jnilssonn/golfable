@@ -56,7 +56,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
 - 🎯 **Practice drills** for putting, chipping and the range
 - 🥇 **Badges, titles and avatar rings** you earn by playing
-- 🔒 **Your data, your call**: privacy settings, download your data, delete your account
+- 🔒 **Your data, your call**: privacy settings, and download your data whenever you like
 - 🌙 **Light and dark mode**
 
 More on each of these below.
@@ -433,12 +433,11 @@ up to you, in **Privacy** on your profile:
 - **Live rounds** can be hidden from friends.
 - **Player search**: choose whether others can find you by name.
 
-From the account menu you can **download all your data** as a file, or **delete your account**
-and everything in it. The [privacy policy and terms](https://golfable.nilssonjonathan.com/privacy)
+From the account menu you can **download all your data** as a file. The [privacy policy and terms](https://golfable.nilssonjonathan.com/privacy)
 are in the app, in plain language.
 
 <div align="center">
-<img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Download my data and Delete account, in dark mode">
+<img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Golf rules, the theme switch and Download my data, in dark mode">
 <br><sub>The account menu, in dark mode.</sub>
 </div>
 
