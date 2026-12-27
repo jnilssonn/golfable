@@ -537,12 +537,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**753 commits** since 2026-02-02 · **456** in the last 30 days · last updated 2026-12-26
+**755 commits** since 2026-02-02 · **458** in the last 30 days · last updated 2026-12-27
 
 **Contributors**
 
-- jnilssonn — 633 commits
-- Claude (AI pair programmer) — 319 commits
+- jnilssonn — 635 commits
+- Claude (AI pair programmer) — 320 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -551,6 +551,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-27 | Read how the game format is played from the scorecard's settings wheel |
 | 2026-12-26 | Make the first profile levels a little slower to reach |
 | 2026-12-26 | Play a round or a whole tournament without handicap, with one switch in the lobby and in the tournament settings |
 | 2026-12-26 | Show each player's picture or color and a standings bar in the game mode sheets, with Wolf's history in its own popup |
@@ -560,7 +561,6 @@ automatically from the development repository on every release.
 | 2026-12-25 | Show the home course under the profile picture instead of in the bag card |
 | 2026-12-25 | Show clearly which round is selected in Score over time, and drop the Shot stats heading |
 | 2026-12-25 | Give each number in the handicap averages its own room on small phones |
-| 2026-12-25 | Name the putting rings Short, Medium and Long like in shot tracking |
 <!-- activity:end -->
 
 <br>
