@@ -585,12 +585,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**759 commits** since 2026-02-02 · **462** in the last 30 days · last updated 2026-12-27
+**762 commits** since 2026-02-02 · **465** in the last 30 days · last updated 2026-12-27
 
 **Contributors**
 
-- jnilssonn — 639 commits
-- Claude (AI pair programmer) — 323 commits
+- jnilssonn — 642 commits
+- Claude (AI pair programmer) — 325 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -599,6 +599,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-27 | Give Scorekortet its own home-screen icon, an S |
+| 2026-12-27 | Use the app in Swedish as Scorekortet, and meet Bogey Tracker, the new name |
 | 2026-12-27 | Test the rule book from a started round |
 | 2026-12-27 | Find rule answers from longer sentences too |
 | 2026-12-27 | Look up golf rules in plain words, with moving pictures, from the scorecard |
@@ -607,8 +609,6 @@ automatically from the development repository on every release.
 | 2026-12-26 | Play a round or a whole tournament without handicap, with one switch in the lobby and in the tournament settings |
 | 2026-12-26 | Show each player's picture or color and a standings bar in the game mode sheets, with Wolf's history in its own popup |
 | 2026-12-26 | Show blue dots where players get a handicap stroke, on the scorecard and in Go to hole |
-| 2026-12-26 | Show the profile's Scoring card on the Stats tab only |
-| 2026-12-25 | Tap your score to change it, and open your shot tracking from a bar above the number pad |
 <!-- activity:end -->
 
 <br>
