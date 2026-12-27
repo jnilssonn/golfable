@@ -537,12 +537,12 @@ Golfable is built in the open, but the source code is private. This section is u
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**755 commits** since 2026-02-02 · **458** in the last 30 days · last updated 2026-12-27
+**759 commits** since 2026-02-02 · **462** in the last 30 days · last updated 2026-12-27
 
 **Contributors**
 
-- jnilssonn — 635 commits
-- Claude (AI pair programmer) — 320 commits
+- jnilssonn — 639 commits
+- Claude (AI pair programmer) — 323 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -551,6 +551,9 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-27 | Test the rule book from a started round |
+| 2026-12-27 | Find rule answers from longer sentences too |
+| 2026-12-27 | Look up golf rules in plain words, with moving pictures, from the scorecard |
 | 2026-12-27 | Read how the game format is played from the scorecard's settings wheel |
 | 2026-12-26 | Make the first profile levels a little slower to reach |
 | 2026-12-26 | Play a round or a whole tournament without handicap, with one switch in the lobby and in the tournament settings |
@@ -558,9 +561,6 @@ automatically from the development repository on every release.
 | 2026-12-26 | Show blue dots where players get a handicap stroke, on the scorecard and in Go to hole |
 | 2026-12-26 | Show the profile's Scoring card on the Stats tab only |
 | 2026-12-25 | Tap your score to change it, and open your shot tracking from a bar above the number pad |
-| 2026-12-25 | Show the home course under the profile picture instead of in the bag card |
-| 2026-12-25 | Show clearly which round is selected in Score over time, and drop the Shot stats heading |
-| 2026-12-25 | Give each number in the handicap averages its own room on small phones |
 <!-- activity:end -->
 
 <br>
