@@ -433,8 +433,7 @@ up to you, in **Privacy** on your profile:
 - **Live rounds** can be hidden from friends.
 - **Player search**: choose whether others can find you by name.
 
-From the account menu you can **download all your data** as a file. The [privacy policy and terms](https://golfable.nilssonjonathan.com/privacy)
-are in the app, in plain language.
+From the account menu you can **download all your data** as a file.
 
 <div align="center">
 <img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Golf rules, the theme switch and Download my data, in dark mode">
