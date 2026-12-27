@@ -42,6 +42,7 @@ it opens like a normal app. Nothing to download from an app store.
 
 - 📱 **A shared live scorecard** for your whole group, on every phone at once
 - ⛳ **13 game formats**, from stroke play and Stableford to scramble, greensome and foursome
+- 📖 **Golf rules in plain words**: search for what happened and see what to do, with moving pictures
 - ⚔️ **Match play with handicap strokes**: one on one, two against two, one against two or three with a head start, or everyone against everyone in a Round Robin
 - 🔵 **Handicap strokes marked for you**: a blue dot on every hole where a player gets one
 - ⚖️ **Handicap your way**: play with it, take a percentage off, or turn it off and play level
@@ -94,6 +95,16 @@ Team handicaps are worked out for you using the usual allowances, and you can ch
 format says how many players it's for, and one that doesn't fit your group stays in the list with
 the reason, so you're never stuck halfway into a game that can't work. Three players in a scramble
 or best ball play as one team, and the pairs formats are for two or four.
+
+**Forgot how it works on the 5th tee?** Tap the settings wheel on the scorecard and then **How to play**.
+You get the format you're playing explained in a few short steps, with an example, and one tap takes you
+back to the scorecard.
+
+<div align="center">
+<img src="screenshots/round-settings.png" width="230" alt="The round's settings on the scorecard, with How to play Wolf and Golf rules at the top">&nbsp;&nbsp;
+<img src="screenshots/how-to-play-dark.png" width="230" alt="How to play Wolf in four steps with an example, in dark mode">
+<br><sub>How to play and Golf rules in the settings wheel, and Wolf explained in the middle of a round (dark mode).</sub>
+</div>
 
 <div align="center">
 <img src="screenshots/suggest-course.png" width="230" alt="Suggesting a course the search can't find">
@@ -256,6 +267,29 @@ keeps score, everybody's card is always up to date.
 - **Vibes.** Add a drink or an emoji to a hole. It shows up in the round summary.
 - **9 or 18 holes.** Short rounds work too. Every hole needs a score before a round can be finished.
 - **Late joiners.** If someone joined late and has too few holes for a round of their own, the group can still save the round without them. The summary says whose round wasn't saved.
+
+<br>
+
+## Golf rules in plain words
+
+Ball in the water? Stuck in a bunker? Can't find it at all? Open **Golf rules** from the settings wheel
+on the scorecard, or from the account menu, and get an answer before the group behind catches up.
+
+- **Search for what happened.** Everyday words work, Swedish ones too, and a small typo is fine. Common situations are one tap away.
+- **65 answers you can use at once.** Each one starts with what to do and what it costs, like "+1 stroke" or "No penalty", then takes you through the steps or your choices.
+- **Moving pictures.** 19 animations show where the ball goes and where you may drop. Step through them at your own pace.
+- **Made for the course.** Once your scorecard is open the answers are on your phone, even without signal, and closing them takes you back to the same hole.
+- **Want the full text?** Every answer links to the official rule.
+
+<div align="center">
+<img src="screenshots/golf-rules.png" width="230" alt="Golf rules with a search box, common situations and all answers by topic">&nbsp;&nbsp;
+<img src="screenshots/golf-rules-search-dark.png" width="230" alt="Searching for lost ball: each answer shows its penalty, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/golf-rules-water.png" width="230" alt="My ball is in the water: a picture of the four choices with red stakes">
+<br><sub>Common situations, a search for "lost ball" (dark mode), and the choices when your ball is in the water.</sub>
+</div>
+
+The answers and pictures are Golfable's own. They are not connected to or approved by the R&A or the
+USGA, and the official rules and your club's local rules always apply.
 
 <br>
 
