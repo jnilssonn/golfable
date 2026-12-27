@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Golfable" width="96" height="96">
+<img src="assets/logo.png" alt="Bogey Tracker" width="96" height="96">
 
-# Golfable
+# Bogey Tracker
 
 **Score smarter. Track every round. Play with your crew.**
 
@@ -23,9 +23,9 @@ and actually learning something from the rounds you play.
 
 <br>
 
-## What is Golfable?
+## What is Bogey Tracker?
 
-Golfable is a website you open on your phone on the first tee. One person starts a game, the
+Bogey Tracker is a website you open on your phone on the first tee. One person starts a game, the
 others join by scanning a QR code, and from then on every score shows up on everyone's phone
 straight away. No more "what did you get on 7?" on the walk to the next tee.
 
@@ -57,6 +57,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 🎯 **Practice drills** for putting, chipping and the range
 - 🥇 **Badges, titles and avatar rings** you earn by playing
 - 🔒 **Your data, your call**: privacy settings, and download your data whenever you like
+- 🇬🇧 **In English and Swedish**, and you switch in the menu
 - 🌙 **Light and dark mode**
 
 More on each of these below.
@@ -115,7 +116,7 @@ back to the scorecard.
 
 ## Match play, any way you like
 
-Match play is the oldest game in golf: win the hole, go one up. Golfable keeps the match for you on
+Match play is the oldest game in golf: win the hole, go one up. Bogey Tracker keeps the match for you on
 every phone, hole by hole, and handles the handicap strokes so the match is fair.
 
 - **One on one, with strokes.** The higher handicap gets the difference as strokes on the hardest
@@ -236,7 +237,7 @@ lists every hole so far: who was the wolf, who they picked and how it went.
 <br><sub>The standings halfway through a Wolf round, and the Wolf history (dark mode).</sub>
 </div>
 
-Golfable only keeps count. It never holds or moves money, and the amounts are only shown to the
+Bogey Tracker only keeps count. It never holds or moves money, and the amounts are only shown to the
 players in the round, never on a follow link or the TV.
 
 <div align="center">
@@ -288,7 +289,7 @@ on the scorecard, or from the account menu, and get an answer before the group b
 <br><sub>Common situations, a search for "lost ball" (dark mode), and the choices when your ball is in the water.</sub>
 </div>
 
-The answers and pictures are Golfable's own. They are not connected to or approved by the R&A or the
+The answers and pictures are Bogey Tracker's own. They are not connected to or approved by the R&A or the
 USGA, and the official rules and your club's local rules always apply.
 
 <br>
@@ -300,10 +301,10 @@ of the green**. Open the **hole map** to see a drawing of the hole, drag to any 
 and pinch to zoom. Distances are hidden when you're nowhere near the hole, so nobody gets a
 silly number from the car park.
 
-Fill in your bag's distances and Golfable adds a **club tip**: "148 m to the middle, your 7-iron
+Fill in your bag's distances and Bogey Tracker adds a **club tip**: "148 m to the middle, your 7-iron
 usually comes up short, take the 6". On the hole map it suggests a club for each shot as you drag.
 
-The course maps are Golfable's own clean drawings of the holes, built from OpenStreetMap, and new
+The course maps are Bogey Tracker's own clean drawings of the holes, built from OpenStreetMap, and new
 courses are added all the time.
 
 <div align="center">
@@ -317,7 +318,7 @@ courses are added all the time.
 ### What does it play like today?
 
 143 metres into the wind on a cool morning isn't really 143 metres. Turn on **Plays like** on the
-hole map, and Golfable counts in the forecast for the course you're on:
+hole map, and Bogey Tracker counts in the forecast for the course you're on:
 
 - **On the scorecard**, a small chip above the GPS distances shows what the shot plays like, with an arrow for the wind. The measured distance stays right where it was.
 - **Tap the chip to see why**: how much the wind adds or takes away, what the temperature does, and how far a side wind moves the ball.
@@ -356,7 +357,7 @@ slows down someone who just wants to keep score. It warns you if the numbers don
 
 ## Every round ends with a story
 
-When the last putt drops, Golfable turns the card into a summary: the full card, a score
+When the last putt drops, Bogey Tracker turns the card into a summary: the full card, a score
 breakdown, par 3/4/5 averages, and **The Big 5**: your par 5s, double bogeys, three-putts, greens
 hit with a short iron, and up-and-downs. Each one is compared with what a golfer with **your own
 handicap** normally does, so a 25 handicapper isn't measured against a scratch player. Match or
@@ -376,7 +377,7 @@ beat it and you get a tick.
 
 ## Your profile, your numbers
 
-Every round feeds your profile: your Golfable HCP, average and best scores, a score-over-time
+Every round feeds your profile: your Bogey Tracker HCP, average and best scores, a score-over-time
 chart, your mix of birdies, pars and bogeys, and sand saves. Pick a year to see that season on
 its own. With tracking on, **Advanced insights** shows how each club does off the tee and into
 the green, and your average putts.
@@ -416,7 +417,7 @@ It fills in as you track your rounds, and about five is enough to get going.
 
 - **AI Coach.** After a few tracked rounds the coach reads your stats and gives you **one thing to work on**, shows where your strokes go, and points you to a drill. It checks in again every 3 tracked rounds and tells you whether you've improved since last time.
 - **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out: get up and down from the sand ten times to become the **Sandman**, or keep beating your handicap by a mile and you may find yourself called the **Sandbagger** 🕵️.
-- **Golfable HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too).
+- **Bogey Tracker HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too).
 - **My Bag.** The clubs you actually carry, with carry and total distances, so tracking and the club tip only offer those.
 - **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game.
 - **Your history.** Every round is saved. Remove the ones you don't want to keep.
@@ -438,6 +439,21 @@ From the account menu you can **download all your data** as a file.
 <div align="center">
 <img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Golf rules, the theme switch and Download my data, in dark mode">
 <br><sub>The account menu, in dark mode.</sub>
+</div>
+
+<br>
+
+## In English or Swedish
+
+The whole app speaks English and Swedish: every screen, the game guides, the golf rules, the emails
+and the AI Coach. It follows your phone's language, and you can switch in the account menu at any
+time. People in the same round can use different languages. In Swedish the app is called
+**Scorekortet**.
+
+<div align="center">
+<img src="screenshots/home-sv.png" width="230" alt="Home screen in Swedish, called Scorekortet">&nbsp;&nbsp;
+<img src="screenshots/golf-rules-sv-dark.png" width="230" alt="Golf rules in Swedish, in dark mode">
+<br><sub>In Swedish the app is Scorekortet. The golf rules are shown in dark mode.</sub>
 </div>
 
 <br>
@@ -477,7 +493,7 @@ The AI Coach points you to the drill that fits your weak spot.
 
 - **Follow link.** Anyone with the link can watch a round or a tournament live, no account needed. They can't touch the scores.
 - **Where's everyone?** Players can choose to show their group's position on the course map. It's off unless you switch it on, and positions are deleted when the round is saved.
-- **Show on TV.** Open golfable on the TV's own web browser, go to `/tv`, type the tournament number, and the leaderboard fills the screen. It keeps the screen awake and looks sharp on 4K TVs.
+- **Show on TV.** Open the app on the TV's own web browser, go to `/tv`, type the tournament number, and the leaderboard fills the screen. It keeps the screen awake and looks sharp on 4K TVs.
 
 <div align="center">
 <img src="screenshots/follow.png" width="230" alt="Follow page leaderboard">&nbsp;&nbsp;
@@ -493,7 +509,7 @@ The AI Coach points you to the drill that fits your weak spot.
 
 ## Run a tournament
 
-This is where Golfable stops being a scorecard and becomes a tournament desk in your pocket.
+This is where Bogey Tracker stops being a scorecard and becomes a tournament desk in your pocket.
 Pick a starting point and change anything you like:
 
 | Rounds on a course | Matches, outdoors or in a simulator |
@@ -565,7 +581,7 @@ type the final result (like "2 up" or 18–19 points).
 
 ## Project activity
 
-Golfable is built in the open, but the source code is private. This section is updated
+Bogey Tracker is built in the open, but the source code is private. This section is updated
 automatically from the development repository on every release.
 
 <!-- activity:start -->
@@ -599,7 +615,7 @@ automatically from the development repository on every release.
 
 ## Feedback
 
-Golfable is used by real groups every week, and most of what's in it started as someone saying
+Bogey Tracker is used by real groups every week, and most of what's in it started as someone saying
 "you know what would be nice…". If that's you:
 
 - 🐛 **Something broke?** [Open a bug report](https://github.com/jnilssonn/golfable/issues/new?template=bug_report.yml)
