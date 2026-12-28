@@ -54,9 +54,12 @@ it opens like a normal app. Nothing to download from an app store.
 - 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
+- 🤝 **Friend links** that work once, so you can add each other even if you're hidden from search
+- ⏱️ **Round times**: how long your round took, and how long each course usually takes
 - 🎯 **Practice drills** for putting, chipping and the range
 - 🥇 **Badges, titles and avatar rings** you earn by playing
 - 🔒 **Your data, your call**: privacy settings, and download your data whenever you like
+- 🔑 **Sign in with your email or Google**, or play as a guest
 - 🇬🇧 **In English and Swedish**, and you switch in the menu
 - 🌙 **Light and dark mode**
 
@@ -386,13 +389,29 @@ beat it and you get a tick.
 
 <div align="center">
 <img src="screenshots/round-summary.png" width="230" alt="Round summary">&nbsp;&nbsp;
-<img src="screenshots/summary-the-big-5.png" width="230" alt="The Big 5 compared with a 10 handicap: matched or beaten in 4 of 5">&nbsp;&nbsp;
+<img src="screenshots/summary-the-big-5.png" width="230" alt="The Big 5 compared with a 10 handicap: matched or beaten in all five">&nbsp;&nbsp;
 <img src="screenshots/summary-vibes.png" width="230" alt="Vibes and score breakdown">
 </div>
 
+- **See how long it took.** The time is right under the date, next to your own usual time on the course.
 - **Share a recap image** of the round to your group chat.
 - **Email the scorecard** to yourself with one tap.
 - **New badges** you unlocked in the round show up on one card.
+
+### How long does a round take here?
+
+Will you be home for dinner? Bogey Tracker keeps the time in the background, with no clock ticking on the
+scorecard, and shows it where it helps:
+
+- **After the round**: "4 h 12 min, 8 min faster than usual here". The comparison is with your own earlier rounds on the course.
+- **When you pick a course**: how long a round usually takes there, once enough rounds have been played.
+- **On your profile**: your usual time on each course you play, under **Rounds**.
+
+<div align="center">
+<img src="screenshots/course-times.png" width="230" alt="Choosing between three courses, each with the time a round usually takes">&nbsp;&nbsp;
+<img src="screenshots/round-times-dark.png" width="230" alt="Your usual time on each course, in dark mode">
+<br><sub>The usual time when you pick a course, and your own times on the profile (dark mode).</sub>
+</div>
 
 <br>
 
@@ -440,9 +459,46 @@ It fills in as you track your rounds, and about five is enough to get going.
 - **Badges, titles and rings.** Earn badges for things you do on the course, a title to show under your name, and a ring around your profile picture. Titles are earned, never handed out: get up and down from the sand ten times to become the **Sandman**, or keep beating your handicap by a mile and you may find yourself called the **Sandbagger** 🕵️.
 - **Bogey Tracker HCP.** A handicap that updates as you play. New players can enter their current handicap to start from (plus handicaps work too).
 - **My Bag.** The clubs you actually carry, with carry and total distances, so tracking and the club tip only offer those.
-- **Friends.** Add friends, see their profiles, see when they're out on the course, and invite them straight into a game.
+- **Friends.** Add friends by name or with [a friend link](#add-friends-even-if-youre-hidden), see their profiles, see when they're out on the course, and invite them straight into a game.
 - **Your history.** Every round is saved. Remove the ones you don't want to keep.
 - **Light or dark.** The whole app has a dark mode.
+
+<br>
+
+## Add friends, even if you're hidden
+
+Don't want strangers to find your name? Turn off **Appear in player search** on your profile, and
+you no longer show up when others search. You can still add the friends you want, with a link:
+
+1. Open **Friends**, then **Find friends**, and tap **Send a friend link**.
+2. Send the link in a chat, or let your friend scan the QR code when you're standing next to each other.
+3. Your friend opens it and taps **Add friend**. Done, you're friends.
+
+**It works once, for 7 days.** If it ends up in the wrong chat, you can cancel it until someone has used
+it. It also works when you're both hidden from search.
+
+<div align="center">
+<img src="screenshots/friend-link-dark.png" width="230" alt="A friend link with a QR code and a button to send it, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/friend-link-open.png" width="230" alt="What the friend sees: Sara Holm wants to be friends">&nbsp;&nbsp;
+<img src="screenshots/privacy.png" width="230" alt="Privacy on the profile, with player search turned off">
+<br><sub>The link to send or scan (dark mode), what your friend sees, and the switch for player search.</sub>
+</div>
+
+<br>
+
+## Sign in your way
+
+You can play as a guest, but with an account your rounds, stats and friends follow you to any phone.
+Create one with **your email and a password**, or continue with **Google**.
+
+Already using Google? Add a password under **How you sign in** in the account menu, and both ways open
+the same account. If you want, you can then remove Google and keep everything you have.
+
+<div align="center">
+<img src="screenshots/email-sign-in.png" width="230" alt="Signing in with an email address and a password">&nbsp;&nbsp;
+<img src="screenshots/sign-in-methods-dark.png" width="230" alt="How you sign in: Google is in use and a password can be added, in dark mode">
+<br><sub>Signing in with your email, and adding a password next to Google (dark mode).</sub>
+</div>
 
 <br>
 
@@ -453,12 +509,12 @@ up to you, in **Privacy** on your profile:
 
 - **Rounds and stats** are for the friends you've accepted, unless you open them up to everyone.
 - **Live rounds** can be hidden from friends.
-- **Player search**: choose whether others can find you by name.
+- **Player search**: choose whether others can find you by name. If you're hidden, you can still add friends with [a friend link](#add-friends-even-if-youre-hidden).
 
 From the account menu you can **download all your data** as a file.
 
 <div align="center">
-<img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with Golf rules, the theme switch and Download my data, in dark mode">
+<img src="screenshots/account-menu-dark.png" width="230" alt="Account menu with the theme and language switches, How you sign in and Download my data, in dark mode">
 <br><sub>The account menu, in dark mode.</sub>
 </div>
 
