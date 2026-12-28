@@ -111,7 +111,7 @@ The course list holds more than 4,000 golf clubs in Sweden, Denmark, Finland, Ge
 the United Kingdom and the United States. You rarely have to search it, because the courses you're
 most likely to play come first:
 
-- **Your favourites** are always at the top. Tap the star next to a club to add it.
+- **Your favourites** are always at the top. When you're signed in, tap the star next to a club to add it.
 - **Near you** lists the closest courses, with the distance to each one. It's your choice to turn it on, and your position stays on your phone.
 - **One country at a time.** After that comes every club in your country. Going on a golf trip? Tap the country button and pick another one, and the app remembers it for next time.
 - **Search finds them all.** Type a name and you get the matches in your country first, then the ones in other countries.
