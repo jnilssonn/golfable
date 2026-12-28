@@ -662,12 +662,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**787 commits** since 2026-02-02 · **490** in the last 30 days · last updated 2026-12-28
+**791 commits** since 2026-02-02 · **494** in the last 30 days · last updated 2026-12-28
 
 **Contributors**
 
-- jnilssonn — 667 commits
-- Claude (AI pair programmer) — 337 commits
+- jnilssonn — 671 commits
+- Claude (AI pair programmer) — 339 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -677,6 +677,8 @@ automatically from the development repository on every release.
 | Date | Change |
 |---|---|
 | 2026-12-28 | Show only the emoji for a picked-up hole on the full card, without the yellow tile |
+| 2026-12-28 | Keep a half-typed side game distance when the group moves on, and explain stroke play with handicap |
+| 2026-12-28 | See your place, news from other groups and the side games during a tournament round, and let the organiser choose when results show |
 | 2026-12-28 | Make the pick-up row and number keys smaller, and enter scores from 9 up with a tap |
 | 2026-12-28 | Add the players you just played with as friends, from the round summary |
 | 2026-12-28 | Give the scorecard on the round summary less rounded corners |
@@ -684,8 +686,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Send a friend a link that works once, so you can become friends without showing up in search |
 | 2026-12-28 | Show how long a round took, and how long each course usually takes |
 | 2026-12-28 | Open your own profile with its Privacy settings from the home page too |
-| 2026-12-28 | Remove the last English from the Swedish app, and use one set of words in English |
-| 2026-12-28 | Sign in with your email and a password, not only with Google |
 <!-- activity:end -->
 
 <br>
