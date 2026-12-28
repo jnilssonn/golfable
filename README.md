@@ -662,12 +662,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**779 commits** since 2026-02-02 · **482** in the last 30 days · last updated 2026-12-28
+**781 commits** since 2026-02-02 · **484** in the last 30 days · last updated 2026-12-28
 
 **Contributors**
 
-- jnilssonn — 659 commits
-- Claude (AI pair programmer) — 333 commits
+- jnilssonn — 661 commits
+- Claude (AI pair programmer) — 334 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -676,6 +676,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-28 | Give the scorecard on the round summary less rounded corners |
 | 2026-12-28 | Show average round times only when enough rounds have been played |
 | 2026-12-28 | Send a friend a link that works once, so you can become friends without showing up in search |
 | 2026-12-28 | Show how long a round took, and how long each course usually takes |
@@ -685,7 +686,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Pick a course faster: the nearest ones first, then your own country, with a country button |
 | 2026-12-28 | Use the golf words Swedish players use, like index, treputt and pliktområde |
 | 2026-12-27 | Give Scorekortet its own home-screen icon, an S |
-| 2026-12-27 | Use the app in Swedish as Scorekortet, and meet Bogey Tracker, the new name |
 <!-- activity:end -->
 
 <br>
