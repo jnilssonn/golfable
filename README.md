@@ -606,12 +606,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**774 commits** since 2026-02-02 · **477** in the last 30 days · last updated 2026-12-28
+**777 commits** since 2026-02-02 · **480** in the last 30 days · last updated 2026-12-28
 
 **Contributors**
 
-- jnilssonn — 654 commits
-- Claude (AI pair programmer) — 331 commits
+- jnilssonn — 657 commits
+- Claude (AI pair programmer) — 332 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -620,6 +620,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-28 | Send a friend a link that works once, so you can become friends without showing up in search |
 | 2026-12-28 | Show how long a round took, and how long each course usually takes |
 | 2026-12-28 | Open your own profile with its Privacy settings from the home page too |
 | 2026-12-28 | Remove the last English from the Swedish app, and use one set of words in English |
@@ -629,7 +630,6 @@ automatically from the development repository on every release.
 | 2026-12-27 | Give Scorekortet its own home-screen icon, an S |
 | 2026-12-27 | Use the app in Swedish as Scorekortet, and meet Bogey Tracker, the new name |
 | 2026-12-27 | Test the rule book from a started round |
-| 2026-12-27 | Find rule answers from longer sentences too |
 <!-- activity:end -->
 
 <br>
