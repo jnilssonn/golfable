@@ -45,7 +45,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 📖 **Golf rules in plain words**: search for what happened and see what to do, with moving pictures
 - ⚔️ **Match play with handicap strokes**: one on one, two against two, one against two or three with a head start, or everyone against everyone in a Round Robin
 - 🔵 **Handicap strokes marked for you**: a blue dot on every hole where a player gets one
-- ⚖️ **Handicap your way**: play with it, take a percentage off, or turn it off and play level
+- ⚖️ **Handicap your way**: play with it, take a percentage off, turn it off and play level, or play stroke play with handicap
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
 - 🌍 **More than 4,000 golf clubs in eight countries**, every club in Sweden included, with the nearest ones first
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
@@ -53,6 +53,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 🪜 **Your game by handicap**: see which handicap your putting, chipping and iron play are like
 - 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
+- 📣 **Your place in the tournament while you play**, with news from the other groups and what to beat in the side games
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
 - 🤝 **Friend links** that work once, so you can add each other even if you're hidden from search
 - ⏱️ **Round times**: how long your round took, and how long each course usually takes
@@ -85,7 +86,7 @@ sign in later the round is still theirs.
 
 | Type | Formats |
 |---|---|
-| Everyone plays their own ball | **Stroke play** (count every stroke) · **Stableford** (points per hole, using your handicap) |
+| Everyone plays their own ball | **Stroke play** (count every stroke, with or without handicap) · **Stableford** (points per hole, using your handicap) |
 | Head to head | **Match play** (one on one, win the most holes, with handicap strokes) · **Barracuda** (three players share points on every hole) · **Round Robin** (three or four players, everyone plays everyone at once) |
 | Teams | **Scramble** (everyone plays from the best shot) · **Best ball** (own ball, best score on the hole counts) |
 | Pairs sharing one ball | **Greensome** (both drive, pick one, then take turns) · **Foursome** (take turns from the tee) |
@@ -208,6 +209,21 @@ In Stableford a par is 2 points for everyone.
 <img src="screenshots/no-handicap-lobby-dark.png" width="230" alt="The lobby with Play with handicap turned off, in dark mode">&nbsp;&nbsp;
 <img src="screenshots/no-handicap-scorecard.png" width="230" alt="A Stableford round played level, with points and strokes only">
 <br><sub>Handicap turned off in the lobby (dark mode), and a Stableford round played level.</sub>
+</div>
+
+### Stroke play with handicap
+
+Stroke play normally counts every stroke as it is. Turn on **Play with handicap** and each player's
+handicap strokes come off the score, so a 22 handicap can beat an 8.
+
+- **Both scores side by side.** The scorecard shows net and gross for every player, hole by hole.
+- **Every hole counts.** You play each one to the end, so there's no picking up.
+- **For a tournament too.** Choose it when you create the tournament, and the leaderboard ranks everyone by net score.
+
+<div align="center">
+<img src="screenshots/net-lobby.png" width="230" alt="The lobby of a stroke play round with Play with handicap turned on">&nbsp;&nbsp;
+<img src="screenshots/net-scorecard-dark.png" width="230" alt="Stroke play with handicap: net and gross for four players, in dark mode">
+<br><sub>One switch in the lobby, and the net and gross score on the scorecard (dark mode).</sub>
 </div>
 
 ### Even out the handicaps
@@ -609,6 +625,54 @@ handicap if they don't use the app. Put them into groups, tap **Start all**, and
 its own live scorecard. The leaderboard updates hole by hole, shows how far each group has
 played, and a chart shows who's climbing and who's fading.
 
+### Feel the competition while you play
+
+In a tournament, the hole you're playing also tells you how you're doing against everyone else.
+
+- **Your place, all the time.** A line at the top shows your place, your total and how far it is to
+  the lead: "2nd, +5, 1 behind Erik".
+- **News from the other groups.** When someone takes the lead or makes a birdie close to you on the
+  leaderboard, it pops up in the same line: "Birdie for Johan Berg, now level with you".
+- **Side games on their hole.** Step up to the tee and see that it's closest to the pin here, and that
+  2.4 metres is the one to beat. After the hole you enter yours, and the app tells you if you lead.
+- **The whole leaderboard one tap away**, with today's score, how far everyone has played, and you and
+  your group marked. The side games have their own tab.
+- **A finish worth looking at.** The round summary opens with your place in the tournament, how many
+  players are still out, and the side games you lead.
+
+<div align="center">
+<img src="screenshots/tournament-hole.png" width="230" alt="Hole 8 in a tournament: 2nd, 1 behind the lead, with closest to the pin on this hole and 2.4 metres to beat">&nbsp;&nbsp;
+<img src="screenshots/tournament-news-dark.png" width="230" alt="News on the hole screen: Birdie for Johan Berg, now level with you, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/tournament-board.png" width="230" alt="The tournament leaderboard inside a round, with your own row marked">
+<br><sub>Your place and the side game on this hole, news from another group (dark mode), and the tournament's leaderboard inside the round.</sub>
+</div>
+
+<br>
+
+<div align="center">
+<img src="screenshots/tournament-side-games.png" width="230" alt="Side games in the round: who leads closest to the pin and longest drive">&nbsp;&nbsp;
+<img src="screenshots/tournament-summary-dark.png" width="230" alt="Round summary: 1st of 9 and leading closest to the pin, in dark mode">
+<br><sub>The side games tab, and the round summary with your place in the tournament (dark mode).</sub>
+</div>
+
+### Keep it a secret until the prize giving
+
+The organiser decides what the players see. In a new tournament the leaderboard and the side game
+results are **for the organiser only**, until you tap **Show to everyone**. Show them from the first
+tee, or save them for the clubhouse. (A weekly group starts with its table on show.)
+
+- **Two switches**, one for the leaderboard and one for the side game results. Change them whenever you like, also in the middle of a round.
+- **The TV and the follow link too.** What's hidden for the players is hidden there as well.
+- **Players still see their own group's scores**, and which holes have a side game.
+
+<div align="center">
+<img src="screenshots/organiser-only.png" width="230" alt="The organiser view: Only you see the leaderboard, with a Show to everyone button">&nbsp;&nbsp;
+<img src="screenshots/organiser-switches-dark.png" width="230" alt="What players see: a switch for the leaderboard and one for the side game results, in dark mode">
+<br><sub>The organiser sees the leaderboard and can show it to everyone, and the two switches (dark mode).</sub>
+</div>
+
+### Seasons, knockouts and leagues
+
 <div align="center">
 <img src="screenshots/season.png" width="230" alt="Weekly group standings">&nbsp;&nbsp;
 <img src="screenshots/bracket.png" width="230" alt="Knockout bracket">&nbsp;&nbsp;
@@ -634,7 +698,9 @@ type the final result (like "2 up" or 18–19 points).
 </div>
 <br>
 
-**Organiser tools** live on one page:
+### Organiser tools
+
+Everything lives on one page:
 
 <table align="center">
 <tr>
@@ -644,6 +710,7 @@ type the final result (like "2 up" or 18–19 points).
 - **Schedule**: plan each day's date, club and course
 - **Players and applications**: approve who's in, reuse the list across rounds
 - **Handicap**: play with it or without it, take a percentage off everyone's, or set a max
+- **What players see**: show or hide the leaderboard and the side game results
 - **Groups**: drag and drop, fill them automatically, a QR code for each group
 - **Side games**: longest drive, closest to the pin, or your own; players enter their result from the scorecard
 - **Announcements**: "tee times for round 3 are up" reaches everyone in the event's feed
