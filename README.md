@@ -662,12 +662,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**783 commits** since 2026-02-02 · **486** in the last 30 days · last updated 2026-12-28
+**785 commits** since 2026-02-02 · **488** in the last 30 days · last updated 2026-12-28
 
 **Contributors**
 
-- jnilssonn — 663 commits
-- Claude (AI pair programmer) — 335 commits
+- jnilssonn — 665 commits
+- Claude (AI pair programmer) — 336 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -676,6 +676,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-28 | Make the pick-up row and number keys smaller, and enter scores from 9 up with a tap |
 | 2026-12-28 | Add the players you just played with as friends, from the round summary |
 | 2026-12-28 | Give the scorecard on the round summary less rounded corners |
 | 2026-12-28 | Show average round times only when enough rounds have been played |
@@ -685,7 +686,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Remove the last English from the Swedish app, and use one set of words in English |
 | 2026-12-28 | Sign in with your email and a password, not only with Google |
 | 2026-12-28 | Pick a course faster: the nearest ones first, then your own country, with a country button |
-| 2026-12-28 | Use the golf words Swedish players use, like index, treputt and pliktområde |
 <!-- activity:end -->
 
 <br>
