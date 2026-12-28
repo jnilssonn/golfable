@@ -47,7 +47,7 @@ it opens like a normal app. Nothing to download from an app store.
 - 🔵 **Handicap strokes marked for you**: a blue dot on every hole where a player gets one
 - ⚖️ **Handicap your way**: play with it, take a percentage off, or turn it off and play level
 - 💰 **Play for a pot**: Skins, Nassau, Wolf and Bingo Bango Bongo, with a settle-up list after the round
-- 🇸🇪 **Every golf club in Sweden** ready in the course list
+- 🌍 **More than 4,000 golf clubs in eight countries**, every club in Sweden included, with the nearest ones first
 - 📍 **GPS distances** to the front, middle and back of the green, with a club tip
 - 💨 **"Plays like" distances** that count in the wind and the temperature
 - 🪜 **Your game by handicap**: see which handicap your putting, chipping and iron play are like
@@ -66,13 +66,9 @@ More on each of these below.
 
 ## Start a round in under a minute
 
-Pick how many players, a game format and a course, then tap **Let's play**. The course list holds
-every golf club in Sweden, with your favourites at the top. Friends join by scanning the QR code
-or typing the game code. **Guests can play without an account**, and if they sign in later the
-round is still theirs.
-
-Can't find your course? **Suggest it** right from the search. Tell us the name and the town, and
-you get a note in the app when it's been added. You can still play straight away and type par by hand.
+Pick how many players, a game format and a course, then tap **Let's play**. Friends join by
+scanning the QR code or typing the game code. **Guests can play without an account**, and if they
+sign in later the round is still theirs.
 
 <div align="center">
 <img src="screenshots/new-game.png" width="230" alt="New game setup with friends invited">&nbsp;&nbsp;
@@ -106,6 +102,31 @@ back to the scorecard.
 <img src="screenshots/how-to-play-dark.png" width="230" alt="How to play Wolf in four steps with an example, in dark mode">
 <br><sub>How to play and Golf rules in the settings wheel, and Wolf explained in the middle of a round (dark mode).</sub>
 </div>
+
+<br>
+
+## Find your course in seconds
+
+The course list holds more than 4,000 golf clubs in Sweden, Denmark, Finland, Germany, Italy, Spain,
+the United Kingdom and the United States. You rarely have to search it, because the courses you're
+most likely to play come first:
+
+- **Your favourites** are always at the top. When you're signed in, tap the star next to a club to add it.
+- **Near you** lists the closest courses, with the distance to each one. It's your choice to turn it on, and your position stays on your phone.
+- **One country at a time.** After that comes every club in your country. Going on a golf trip? Tap the country button and pick another one, and the app remembers it for next time.
+- **Search finds them all.** Type a name and you get the matches in your country first, then the ones in other countries.
+
+<div align="center">
+<img src="screenshots/courses-near.png" width="230" alt="The course list in Stockholm: two favourites, then the nearest courses with the distance to each">&nbsp;&nbsp;
+<img src="screenshots/courses-countries-dark.png" width="230" alt="Choosing between eight countries, with the number of clubs in each, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/courses-search.png" width="230" alt="Searching for links: matches in Sweden first, then in other countries">
+<br><sub>Favourites and the nearest courses, the country list (dark mode), and a search across countries.</sub>
+</div>
+
+<br>
+
+Can't find your course? **Suggest it** right from the search. Tell us the name and the town, and
+you get a note in the app when it's been added. You can still play straight away and type par by hand.
 
 <div align="center">
 <img src="screenshots/suggest-course.png" width="230" alt="Suggesting a course the search can't find">
