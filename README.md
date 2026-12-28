@@ -606,12 +606,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**766 commits** since 2026-02-02 · **469** in the last 30 days · last updated 2026-12-28
+**768 commits** since 2026-02-02 · **471** in the last 30 days · last updated 2026-12-28
 
 **Contributors**
 
-- jnilssonn — 646 commits
-- Claude (AI pair programmer) — 327 commits
+- jnilssonn — 648 commits
+- Claude (AI pair programmer) — 328 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -620,6 +620,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-28 | Sign in with your email and a password, not only with Google |
 | 2026-12-28 | Pick a course faster: the nearest ones first, then your own country, with a country button |
 | 2026-12-28 | Use the golf words Swedish players use, like index, treputt and pliktområde |
 | 2026-12-27 | Give Scorekortet its own home-screen icon, an S |
@@ -629,7 +630,6 @@ automatically from the development repository on every release.
 | 2026-12-27 | Look up golf rules in plain words, with moving pictures, from the scorecard |
 | 2026-12-27 | Read how the game format is played from the scorecard's settings wheel |
 | 2026-12-26 | Make the first profile levels a little slower to reach |
-| 2026-12-26 | Play a round or a whole tournament without handicap, with one switch in the lobby and in the tournament settings |
 <!-- activity:end -->
 
 <br>
