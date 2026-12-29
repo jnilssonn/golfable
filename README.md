@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**803 commits** since 2026-02-02 · **506** in the last 30 days · last updated 2026-12-29
+**806 commits** since 2026-02-02 · **509** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 683 commits
-- Claude (AI pair programmer) — 344 commits
+- jnilssonn — 686 commits
+- Claude (AI pair programmer) — 346 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Type or correct player names during a round, and ask guests for their name when they join |
 | 2026-12-29 | Show the tournament organizer which groups are slow, held up or fast, with a table of minutes per hole |
 | 2026-12-29 | Split a tournament into classes by handicap, men and women or age, each with its own format and leaderboard |
 | 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
@@ -797,7 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Keep a half-typed side game distance when the group moves on, and explain stroke play with handicap |
 | 2026-12-28 | See your place, news from other groups and the side games during a tournament round, and let the organiser choose when results show |
 | 2026-12-28 | Make the pick-up row and number keys smaller, and enter scores from 9 up with a tap |
-| 2026-12-28 | Add the players you just played with as friends, from the round summary |
 <!-- activity:end -->
 
 <br>
