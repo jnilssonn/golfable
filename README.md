@@ -729,12 +729,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**797 commits** since 2026-02-02 · **500** in the last 30 days · last updated 2026-12-29
+**800 commits** since 2026-02-02 · **503** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 677 commits
-- Claude (AI pair programmer) — 342 commits
+- jnilssonn — 680 commits
+- Claude (AI pair programmer) — 343 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -743,6 +743,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Split a tournament into classes by handicap, men and women or age, each with its own format and leaderboard |
 | 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
 | 2026-12-29 | Show a red dot on the full card for players who are out on the course |
 | 2026-12-28 | Keep a tournament open until it has a winner or is marked as done |
@@ -752,7 +753,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Make the pick-up row and number keys smaller, and enter scores from 9 up with a tap |
 | 2026-12-28 | Add the players you just played with as friends, from the round summary |
 | 2026-12-28 | Give the scorecard on the round summary less rounded corners |
-| 2026-12-28 | Show average round times only when enough rounds have been played |
 <!-- activity:end -->
 
 <br>
