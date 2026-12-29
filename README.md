@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**813 commits** since 2026-02-02 · **516** in the last 30 days · last updated 2026-12-29
+**815 commits** since 2026-02-02 · **518** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 692 commits
-- Claude (AI pair programmer) — 350 commits
+- jnilssonn — 694 commits
+- Claude (AI pair programmer) — 351 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Give Å, Ä and Ö room in big headlines, and say where the game code is now |
 | 2026-12-29 | Offer the personal link to save also when the ordinary link was already saved |
 | 2026-12-29 | Find your tournament again without an account: a list on the phone, a link to save and a tournament number |
 | 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
@@ -797,7 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-29 | Split a tournament into classes by handicap, men and women or age, each with its own format and leaderboard |
 | 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
 | 2026-12-29 | Show a red dot on the full card for players who are out on the course |
-| 2026-12-28 | Keep a tournament open until it has a winner or is marked as done |
 <!-- activity:end -->
 
 <br>
