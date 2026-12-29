@@ -53,8 +53,10 @@ it opens like a normal app. Nothing to download from an app store.
 - 🪜 **Your game by handicap**: see which handicap your putting, chipping and iron play are like
 - 📊 **Shot tracking (Simple or Advanced), deep stats and an AI coach** that tells you what to practise
 - 🏆 **Tournaments, golf trips, weekly groups, knockouts and leagues**
+- 🏷️ **Classes in a tournament**: by handicap, men and women or age, each with its own format, leaderboard and winner
 - 📣 **Your place in the tournament while you play**, with news from the other groups and what to beat in the side games
 - 📺 **A live follow link** for friends at home and **a big leaderboard for the TV**
+- 🐢 **Pace of play for the organiser**: see which groups are slow, held up or fast
 - 🤝 **Friend links** that work once, so you can add each other even if you're hidden from search
 - ⏱️ **Round times**: how long your round took, and how long each course usually takes
 - 🎯 **Practice drills** for putting, chipping and the range
@@ -625,6 +627,26 @@ handicap if they don't use the app. Put them into groups, tap **Start all**, and
 its own live scorecard. The leaderboard updates hole by hole, shows how far each group has
 played, and a chart shows who's climbing and who's fading.
 
+### Classes, so everyone has something to win
+
+Low handicaps in stroke play, everyone else in Stableford, and a prize for the best senior? Split the
+tournament into classes, and each one gets **its own format, its own leaderboard and its own winner**.
+
+- **You decide who fits.** Set a class by handicap, for men or women, by age, or a mix. Up to ten classes.
+- **Its own way to play.** Stroke play, Stableford, scramble and more, with or without handicap, class by class.
+- **Players pick their class when they sign up.** The app shows what each class plays, and closes the ones
+  their handicap doesn't fit. You can still move players before the round starts.
+- **Too few in a class?** The app tells you, and you merge it with another one in two taps.
+- **Everywhere you look.** The leaderboard has a tab for each class, and so does the follow link. The TV shows
+  them one after the other, and your place during the round is your place in your own class.
+
+<div align="center">
+<img src="screenshots/classes-setup.png" width="230" alt="A tournament split into four classes: Class A in stroke play, and Class B, Women and Seniors in Stableford">&nbsp;&nbsp;
+<img src="screenshots/classes-sign-up.png" width="230" alt="Signing up with handicap 16.4: Class A doesn't fit, Women is picked">&nbsp;&nbsp;
+<img src="screenshots/classes-leaderboard-dark.png" width="230" alt="The leaderboard for the Women class, with a tab for each class, in dark mode">
+<br><sub>Set up the classes, pick yours when you sign up, and a leaderboard for each class (dark mode).</sub>
+</div>
+
 ### Feel the competition while you play
 
 In a tournament, the hole you're playing also tells you how you're doing against everyone else.
@@ -671,6 +693,27 @@ tee, or save them for the clubhouse. (A weekly group starts with its table on sh
 <br><sub>The organiser sees the leaderboard and can show it to everyone, and the two switches (dark mode).</sub>
 </div>
 
+### Spot the slow group before the queue builds
+
+With many groups on the course, it only takes one to hold up the rest. **Pace of play** shows the
+organiser how every group is moving, worked out from when the scores come in. Nobody has to start a timer.
+
+- **Straight to the group that needs a look.** "26 min behind Group 3, was 9 at the start". Slow groups and
+  groups that have stopped entering scores come first.
+- **Slow, or just waiting?** A group stuck behind a slow one is marked **Held up**, so you talk to the right people.
+- **Compared with today.** The usual time comes from the groups in the same round, so a slow day for everyone
+  doesn't make every group look slow.
+- **Hole by hole.** Tap a group to see its minutes on each hole, or open the table with every group side by side:
+  green for faster than usual, yellow and red for slower.
+- **Only for the organiser.** It never shows on a scorecard, the follow link or the TV.
+
+<div align="center">
+<img src="screenshots/pace-look-dark.png" width="230" alt="Pace of play: Group 2 has no new scores and Group 4 is slow, in dark mode">&nbsp;&nbsp;
+<img src="screenshots/pace-group.png" width="230" alt="Group 4's minutes on each hole against the usual time, with three slow holes in red">&nbsp;&nbsp;
+<img src="screenshots/pace-table.png" width="230" alt="A table with minutes per hole for eight groups, in green, yellow and red">
+<br><sub>The groups that need a look (dark mode), one group hole by hole, and all groups in one table.</sub>
+</div>
+
 ### Seasons, knockouts and leagues
 
 <div align="center">
@@ -709,9 +752,11 @@ Everything lives on one page:
 
 - **Schedule**: plan each day's date, club and course
 - **Players and applications**: approve who's in, reuse the list across rounds
+- **Classes**: by handicap, men and women or age, each with its own format
 - **Handicap**: play with it or without it, take a percentage off everyone's, or set a max
 - **What players see**: show or hide the leaderboard and the side game results
 - **Groups**: drag and drop, fill them automatically, a QR code for each group
+- **Pace of play**: which groups are slow, held up or fast
 - **Side games**: longest drive, closest to the pin, or your own; players enter their result from the scorecard
 - **Announcements**: "tee times for round 3 are up" reaches everyone in the event's feed
 - **Score corrections**: fix a mis-tapped score after the round without touching anything else
