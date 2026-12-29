@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**810 commits** since 2026-02-02 · **513** in the last 30 days · last updated 2026-12-29
+**813 commits** since 2026-02-02 · **516** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 690 commits
-- Claude (AI pair programmer) — 348 commits
+- jnilssonn — 692 commits
+- Claude (AI pair programmer) — 350 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Offer the personal link to save also when the ordinary link was already saved |
+| 2026-12-29 | Find your tournament again without an account: a list on the phone, a link to save and a tournament number |
 | 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
 | 2026-12-29 | Show our email address on the About, privacy and terms pages |
 | 2026-12-29 | Type or correct player names during a round, and ask guests for their name when they join |
@@ -796,8 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
 | 2026-12-29 | Show a red dot on the full card for players who are out on the course |
 | 2026-12-28 | Keep a tournament open until it has a winner or is marked as done |
-| 2026-12-28 | Show only the emoji for a picked-up hole on the full card, without the yellow tile |
-| 2026-12-28 | Keep a half-typed side game distance when the group moves on, and explain stroke play with handicap |
 <!-- activity:end -->
 
 <br>
