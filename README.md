@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**819 commits** since 2026-02-02 · **522** in the last 30 days · last updated 2026-12-29
+**822 commits** since 2026-02-02 · **525** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 698 commits
-- Claude (AI pair programmer) — 353 commits
+- jnilssonn — 701 commits
+- Claude (AI pair programmer) — 354 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -795,9 +795,9 @@ automatically from the development repository on every release.
 | 2026-12-29 | Find your tournament again without an account: a list on the phone, a link to save and a tournament number |
 | 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
 | 2026-12-29 | Show our email address on the About, privacy and terms pages |
+| 2026-12-29 | Keep friend requests and tournament news arriving live on every address |
 | 2026-12-29 | Type or correct player names during a round, and ask guests for their name when they join |
 | 2026-12-29 | Show the tournament organizer which groups are slow, held up or fast, with a table of minutes per hole |
-| 2026-12-29 | Split a tournament into classes by handicap, men and women or age, each with its own format and leaderboard |
 <!-- activity:end -->
 
 <br>
