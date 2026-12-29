@@ -729,12 +729,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**793 commits** since 2026-02-02 · **496** in the last 30 days · last updated 2026-12-29
+**797 commits** since 2026-02-02 · **500** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 673 commits
-- Claude (AI pair programmer) — 340 commits
+- jnilssonn — 677 commits
+- Claude (AI pair programmer) — 342 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -743,6 +743,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
+| 2026-12-29 | Show a red dot on the full card for players who are out on the course |
 | 2026-12-28 | Keep a tournament open until it has a winner or is marked as done |
 | 2026-12-28 | Show only the emoji for a picked-up hole on the full card, without the yellow tile |
 | 2026-12-28 | Keep a half-typed side game distance when the group moves on, and explain stroke play with handicap |
@@ -751,8 +753,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Add the players you just played with as friends, from the round summary |
 | 2026-12-28 | Give the scorecard on the round summary less rounded corners |
 | 2026-12-28 | Show average round times only when enough rounds have been played |
-| 2026-12-28 | Send a friend a link that works once, so you can become friends without showing up in search |
-| 2026-12-28 | Show how long a round took, and how long each course usually takes |
 <!-- activity:end -->
 
 <br>
