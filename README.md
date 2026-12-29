@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**808 commits** since 2026-02-02 · **511** in the last 30 days · last updated 2026-12-29
+**810 commits** since 2026-02-02 · **513** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 688 commits
-- Claude (AI pair programmer) — 347 commits
+- jnilssonn — 690 commits
+- Claude (AI pair programmer) — 348 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
 | 2026-12-29 | Show our email address on the About, privacy and terms pages |
 | 2026-12-29 | Type or correct player names during a round, and ask guests for their name when they join |
 | 2026-12-29 | Show the tournament organizer which groups are slow, held up or fast, with a table of minutes per hole |
@@ -797,7 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-28 | Keep a tournament open until it has a winner or is marked as done |
 | 2026-12-28 | Show only the emoji for a picked-up hole on the full card, without the yellow tile |
 | 2026-12-28 | Keep a half-typed side game distance when the group moves on, and explain stroke play with handicap |
-| 2026-12-28 | See your place, news from other groups and the side games during a tournament round, and let the organiser choose when results show |
 <!-- activity:end -->
 
 <br>
