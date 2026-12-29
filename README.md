@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**815 commits** since 2026-02-02 · **518** in the last 30 days · last updated 2026-12-29
+**817 commits** since 2026-02-02 · **520** in the last 30 days · last updated 2026-12-29
 
 **Contributors**
 
-- jnilssonn — 694 commits
-- Claude (AI pair programmer) — 351 commits
+- jnilssonn — 696 commits
+- Claude (AI pair programmer) — 352 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-29 | Make the Swedish home page sound like a golfer and not like a translation |
 | 2026-12-29 | Give Å, Ä and Ö room in big headlines, and say where the game code is now |
 | 2026-12-29 | Offer the personal link to save also when the ordinary link was already saved |
 | 2026-12-29 | Find your tournament again without an account: a list on the phone, a link to save and a tournament number |
@@ -797,7 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-29 | Show the tournament organizer which groups are slow, held up or fast, with a table of minutes per hole |
 | 2026-12-29 | Split a tournament into classes by handicap, men and women or age, each with its own format and leaderboard |
 | 2026-12-29 | Show the red playing dots on the tournament leaderboard inside a round |
-| 2026-12-29 | Show a red dot on the full card for players who are out on the course |
 <!-- activity:end -->
 
 <br>
