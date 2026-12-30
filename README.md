@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**827 commits** since 2026-02-02 · **530** in the last 30 days · last updated 2026-12-30
+**829 commits** since 2026-02-02 · **532** in the last 30 days · last updated 2026-12-30
 
 **Contributors**
 
-- jnilssonn — 706 commits
-- Claude (AI pair programmer) — 357 commits
+- jnilssonn — 708 commits
+- Claude (AI pair programmer) — 358 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,7 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-30 | Make setting up and starting a round move smoothly, from the sign-in box to the first hole |
 | 2026-12-30 | Stop the scorecard from jerking sideways when the hole changes |
 | 2026-12-30 | Choose if players must finish every hole in a stroke play tournament or class |
 | 2026-12-30 | Pick up on any hole in a regular round, also in stroke play with handicap |
@@ -797,7 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-29 | Offer the personal link to save also when the ordinary link was already saved |
 | 2026-12-29 | Find your tournament again without an account: a list on the phone, a link to save and a tournament number |
 | 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
-| 2026-12-29 | Show our email address on the About, privacy and terms pages |
 <!-- activity:end -->
 
 <br>
