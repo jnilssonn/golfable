@@ -774,12 +774,12 @@ Bogey Tracker is built in the open, but the source code is private. This section
 automatically from the development repository on every release.
 
 <!-- activity:start -->
-**822 commits** since 2026-02-02 · **525** in the last 30 days · last updated 2026-12-29
+**825 commits** since 2026-02-02 · **528** in the last 30 days · last updated 2026-12-30
 
 **Contributors**
 
-- jnilssonn — 701 commits
-- Claude (AI pair programmer) — 354 commits
+- jnilssonn — 704 commits
+- Claude (AI pair programmer) — 356 commits
 - Morgan Johansson — 4 commits
 - Sebastian Fröberg — 3 commits
 - Mojjozz — 2 commits
@@ -788,6 +788,8 @@ automatically from the development repository on every release.
 
 | Date | Change |
 |---|---|
+| 2026-12-30 | Choose if players must finish every hole in a stroke play tournament or class |
+| 2026-12-30 | Pick up on any hole in a regular round, also in stroke play with handicap |
 | 2026-12-29 | Confirm your email or choose a new password on our own page instead of Firebase's |
 | 2026-12-29 | Make the Swedish home page sound like a golfer and not like a translation |
 | 2026-12-29 | Give Å, Ä and Ö room in big headlines, and say where the game code is now |
@@ -796,8 +798,6 @@ automatically from the development repository on every release.
 | 2026-12-29 | Remind players to check their spam folder whenever the app sends an email |
 | 2026-12-29 | Show our email address on the About, privacy and terms pages |
 | 2026-12-29 | Keep friend requests and tournament news arriving live on every address |
-| 2026-12-29 | Type or correct player names during a round, and ask guests for their name when they join |
-| 2026-12-29 | Show the tournament organizer which groups are slow, held up or fast, with a table of minutes per hole |
 <!-- activity:end -->
 
 <br>
